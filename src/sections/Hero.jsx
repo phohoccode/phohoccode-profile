@@ -1,5 +1,5 @@
 import { SOCIAL_LINKS, PROJECT_COUNT } from "@/config/data";
-import { SiReact, SiTailwindcss } from "react-icons/si";
+import { SiReact, SiTailwindcss, SiNextdotjs, SiNestjs, SiTypescript } from "react-icons/si";
 import { FaNodeJs } from "react-icons/fa6";
 import { motion } from "framer-motion";
 import Counter from "@/components/Counter";
@@ -21,16 +21,28 @@ const Hero = () => {
 
           {/* Floating UI Icons */}
           <SiReact
-            title="Library"
-            className="absolute text-lime-400 size-12 top-5 sm:top-0 right-10 md:right-25 lg:right-15 2xl:right-40 animate-[bounce_3s_infinite] drop-shadow-[0_0_10px_#0aff47]"
+            title="React"
+            className="z-10 absolute text-lime-400 size-12 top-5 sm:top-0 right-10 md:right-25 lg:right-15 2xl:right-40 animate-[bounce_3s_infinite] drop-shadow-[0_0_10px_#0aff47]"
+          />
+          <SiNextdotjs
+            title="Next.js"
+            className="z-10 absolute text-lime-400 size-9 md:size-10 top-1/2 -translate-y-1/2 right-1 md:right-6 lg:right-2 2xl:right-24 animate-pulse drop-shadow-[0_0_12px_#0aff47]"
+          />
+          <SiTypescript
+            title="TypeScript"
+            className="z-10 absolute text-lime-400 size-8 md:size-9 top-1/2 -translate-y-1/2 left-1 md:left-6 lg:left-2 2xl:left-24 animate-pulse drop-shadow-[0_0_12px_#0aff47]"
           />
           <FaNodeJs
-            title="Lan"
-            className="absolute text-lime-400 size-10 bottom-10 left-5 md:left-25 lg:left-15 xl:left-20 2xl:left-40 animate-pulse drop-shadow-[0_0_20px_#0aff47] cursor-pointer"
+            title="Node.js"
+            className="z-10 absolute text-lime-400 size-10 bottom-10 left-5 md:left-25 lg:left-15 xl:left-20 2xl:left-40 animate-pulse drop-shadow-[0_0_20px_#0aff47] cursor-pointer"
+          />
+          <SiNestjs
+            title="NestJS"
+            className="z-10 absolute text-lime-400 size-9 md:size-10 -bottom-12 md:-bottom-14 left-1/2 -translate-x-1/2 animate-pulse drop-shadow-[0_0_12px_#0aff47]"
           />
           <SiTailwindcss
-            title="Framework"
-            className="absolute text-lime-400 size-10 bottom-10 md:bottom-20 right-2 md:right-20 lg:right-10 2xl:right-40 animate-[bounce_3s_infinite] drop-shadow-[0_0_10px_#0aff47]"
+            title="Tailwind CSS"
+            className="z-10 absolute text-lime-400 size-10 bottom-10 md:bottom-20 right-2 md:right-20 lg:right-10 2xl:right-40 animate-[bounce_3s_infinite] drop-shadow-[0_0_10px_#0aff47]"
           />
 
           <motion.div
@@ -38,11 +50,12 @@ const Hero = () => {
             dragConstraints={{ left: 0, right: 0, bottom: 0, top: 0 }}
             className="absolute top-0 left-5 md:left-0 lg:left-5 2xl:left-30 -rotate-18 font-space text-lime-400 font-bold animate-[bounce_2s_infinite] border-y-2 border-lime-300 p-4 md:p-6 rounded-full drop-shadow-[0_0_15px_#84ff65]"
           >
-            <div className="text-3xl md:text-5xl font-bold">
-              <Counter value={PROJECT_COUNT} start={true} />+
+            <div className="text-3xl md:text-5xl font-bold text-center">
+              <Counter value={PROJECT_COUNT} start={true} />
+              {PROJECT_COUNT >= 10 ? "+" : ""}
             </div>
-            <div className="text-xs md:text-md mt-1 text-center" style={{ fontFamily: "Inter" }}>
-              ProjectS
+            <div className="text-xs md:text-md mt-1 text-center">
+              Dự án
             </div>
           </motion.div>
 
@@ -57,8 +70,8 @@ const Hero = () => {
                 duration: 5,
                 ease: "easeInOut",
               }}
-              src="https://res.cloudinary.com/dpc9p1npw/image/upload/f_auto,q_auto/sajin-cl-profile_qlpsx2.webp"
-              alt="Sajin CL Profile"
+              src="/images/profile.jpg"
+              alt="Ảnh đại diện Nhan Quốc Việt"
               size={400}
               fetchPriority="high"
               className="w-full h-full scale-140 translate-y-7 object-contain"
@@ -68,23 +81,23 @@ const Hero = () => {
 
         {/* LEFT SIDE: Text & Social Content */}
         <div className="w-full lg:w-1/2 space-y-6 text-center lg:text-left">
-          <h1 className="text-gray-300 text-5xl font-bold hidden xl:block font-space">FULL STACK DEVELOPER</h1>
+          <h1 className="text-gray-300 text-5xl font-bold hidden xl:block font-space">LẬP TRÌNH VIÊN FULL STACK</h1>
           <h1 className=" text-sm text-lime-400 tracking-wide font-mono">
             <span
               className="inline-block w-2 h-2 bg-lime-400 rounded-full animate-pulse shadow-[0_0_8px_#84cc16] [animation-duration:0.7s] mr-2 "
             >
             </span>
-            AVAILABLE FOR WORK - TAMIL NADU | KERALA | BANGALORE
+            SẴN SÀNG LÀM VIỆC - LÀM VIỆC TỪ XA & TOÀN QUỐC
           </h1>
 
-          <h2 className="text-gray-100 text-5xl font-bold tracking-widest font-inter">SAJIN CL</h2>
+          <h2 className="text-gray-100 text-5xl font-bold tracking-widest font-inter">NHAN QUỐC VIỆT</h2>
 
           <div className="min-h-10">
             <h2 className="flex items-center justify-center lg:justify-normal gap-2 text-xl  font-bold bg-linear-to-r from-lime-400 via-lime-200 to-green-500 bg-clip-text text-transparent font-mono">
               <span className="hidden lg:block text-gray-300">→</span>
               <Typewriter
                 options={{
-                  strings: ["MERN STACK DEVELOPER", "REACT DEVELOPER", "NODE DEVELOPER", "Freelance Developer"],
+                  strings: ["LẬP TRÌNH VIÊN MERN STACK", "LẬP TRÌNH VIÊN REACT", "LẬP TRÌNH VIÊN NODE.JS", "Lập trình viên Freelance"],
                   autoStart: true,
                   loop: true,
                   delay: 75,
@@ -100,7 +113,7 @@ const Hero = () => {
             whileInView={{ y: 0, opacity: 1, transition: { duration: 0.5 } }}
             viewport={{ once: true }}
           >
-            TURNING IDEAS INTO SCALABLE DIGITAL PRODUCTS
+            BIẾN Ý TƯỞNG THÀNH SẢN PHẨM SỐ CÓ KHẢ NĂNG MỞ RỘNG
           </motion.p>
 
           <h2
@@ -109,10 +122,10 @@ const Hero = () => {
             <Typewriter
               options={{
                 strings: [
-                  "BE,COMPUTER SCIENCE ENGINEER",
-                   "MERN STACK DEVELOPER INTERN – LOGIPROMPT TECHNO SOLUTIONS, TRIVANDRUM",
-                   "Junior Software Developer - Ordinal Technologies Solutions"
-                  ],
+                  "KỸ SƯ CÔNG NGHỆ THÔNG TIN",
+                  "LẬP TRÌNH VIÊN MERN STACK FULL STACK",
+                  "PHÁT TRIỂN ỨNG DỤNG WEB HIỆU NĂNG CAO"
+                ],
                 autoStart: true,
                 loop: true,
                 delay: 60,
@@ -150,12 +163,12 @@ const Hero = () => {
               transition={{ duration: 1.2 }}
               whileHover={{ scale: 1.05, boxShadow: "0 0 25px rgba(132,255,101,0.6)" }}
               whileTap={{ scale: 0.95 }}
-              href="/SajinCL_Mern_Stack_Developer_Resume.pdf"
-              download="SajinCL_Mern_Stack_Developer_Resume.pdf"
-              onClick={() => toast.success("CV Downloaded!")}
+              href="/NhanQuocViet_Mern_Stack_Developer_Resume.pdf"
+              download="NhanQuocViet_Mern_Stack_Developer_Resume.pdf"
+              onClick={() => toast.success("Đã tải xuống CV!")}
               className="whitespace-nowrap px-16 md:px-32 py-3 bg-lime-400 text-black font-mono font-bold hover:bg-lime-300 transition-all duration-300 shadow-lg shadow-lime-400/20 hover:scale-105 active:scale-95 tracking-wider"
             >
-              <span className="flex gap-3 items-center"> <GrDownload /> DOWNLOAD → CV</span>  
+              <span className="flex gap-3 items-center"> <GrDownload /> TẢI XUỐNG → CV</span>  
             </motion.a>
           </div>
         </div>

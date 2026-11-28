@@ -3,10 +3,11 @@ import AboutHighlights from "@/components/AboutHighlights";
 import AboutAI from "@/components/AboutAI";
 
 const About = () => {
-
-
   return (
-    <section id="about" className="min-h-screen bg-stone-950 mt-10 pt-5 overflow-x-hidden">
+    <section
+      id="about"
+      className="min-h-screen bg-stone-950 mt-10 pt-5 overflow-x-hidden"
+    >
       <div className="container mx-auto flex flex-col lg:flex-row justify-between items-center gap-12 py-4">
         {/* Left side video */}
         <div className="w-full md:w-1/2 flex justify-center items-center">
@@ -20,9 +21,11 @@ const About = () => {
             preload="auto"
             className="object-contain p-3 w-full max-w-[540px] h-auto mix-blend-color-dodge scale-125"
           >
-            <source src="https://res.cloudinary.com/dpc9p1npw/video/upload/f_auto,q_auto/hacker-intro_r7fdei.mp4" type="video/mp4" />
+            <source
+              src="https://res.cloudinary.com/dpc9p1npw/video/upload/f_auto,q_auto/hacker-intro_r7fdei.mp4"
+              type="video/mp4"
+            />
           </video>
-
         </div>
 
         {/* Right side content */}
@@ -33,7 +36,7 @@ const About = () => {
             whileInView={{ x: 0, opacity: 1, transition: { duration: 0.5 } }}
             viewport={{ once: true }}
           >
-            ABOUT <span className="text-lime-300">ME </span>
+            VỀ <span className="text-lime-300">TÔI </span>
             <span className="hidden md:inline-block">→</span>
           </motion.h1>
 
@@ -43,49 +46,44 @@ const About = () => {
             whileInView={{ x: 0, opacity: 1, transition: { duration: 0.5 } }}
             viewport={{ once: true }}
           >
-            <span
-              className="hidden md:block text-white rounded-full px-4 py-1 text-xs outline outline-lime-500 hover:bg-lime-400 hover:text-black cursor-pointer"
-            >MERN STACK DEV </span>
-            <span
-              className="hidden md:block text-white rounded-full px-4 py-1 text-xs outline outline-lime-500 hover:bg-lime-400 hover:text-black cursor-pointer"
-            >REACT DEVELOPER </span>
-            <span
-              className="hidden md:block text-white rounded-full px-4 py-1 text-xs outline outline-lime-500 hover:bg-lime-400 hover:text-black cursor-pointer"
-            >NODE DEVELOPER </span>
-            <span
-              className="hidden md:block text-white rounded-full px-4 py-1 text-xs outline outline-lime-500 hover:bg-lime-400 hover:text-black cursor-pointer"
-            >FREELANCER </span>
+            <span className="hidden md:block text-white rounded-full px-4 py-1 text-xs outline outline-lime-500 hover:bg-lime-400 hover:text-black cursor-pointer">
+              LẬP TRÌNH REACT/NEXTJS{" "}
+            </span>
+            <span className="hidden md:block text-white rounded-full px-4 py-1 text-xs outline outline-lime-500 hover:bg-lime-400 hover:text-black cursor-pointer">
+              LẬP TRÌNH NEST.JS{" "}
+            </span>
+            <span className="hidden md:block text-white rounded-full px-4 py-1 text-xs outline outline-lime-500 hover:bg-lime-400 hover:text-black cursor-pointer">
+              FREELANCER{" "}
+            </span>
           </motion.h2>
 
           <motion.p
-            className="text-white text-base leading-normal tracking-widest py-3 [word-spacing:0.25rem] md:[word-spacing:0.5rem] font-space text-center lg:text-left"
+            className="text-white text-justify text-base leading-normal tracking-widest py-3 [word-spacing:0.25rem] md:[word-spacing:0.5rem] font-space lg:text-left"
             initial={{ opacity: 0 }}
             whileInView={{ opacity: 1, transition: { duration: 1 } }}
             viewport={{ once: true }}
           >
-            HELLO, I'M <span className="text-lime-300">SAJIN CL</span>, A
-            <span className="text-lime-300"> FREELANCE WEB DEVELOPER</span>{" "}
-            BUILDING SCALABLE FULL-STACK APPLICATIONS WITH REACT.JS, NEXT.JS,
-            NODE.JS, EXPRESS, AND MONGODB. I SPECIALIZE IN RESPONSIVE UI,
-            SECURE BACKEND SYSTEMS,{" "}
-            <span className="text-lime-300">SEO & SPEED OPTIMIZATION</span>,
-            CONTACT FORM, GOOGLE MAPS, AND {" "}
-             <span className="text-lime-300">
-               PROFESSIONAL EMAIL INTEGRATION. 
-             </span>
-            
-             {" "} I ALSO CREATE PROFESSIONAL{" "}
-            <span className="text-lime-300">POSTER DESIGNS</span>{" "}
-            FOR DIGITAL MARKETING CAMPAIGNS AND BUSINESS PROMOTIONS.
+            XIN CHÀO, TÔI LÀ{" "}
+            <span className="text-lime-300">NHAN QUỐC VIỆT</span>, MỘT{" "}
+            <span className="text-lime-300">LẬP TRÌNH VIÊN WEB</span> ĐANG
+            KHÔNG NGỪNG HỌC HỎI VÀ RÈN LUYỆN QUA CÁC DỰ ÁN THỰC TẾ. TÔI THƯỜNG
+            LÀM VIỆC VỚI{" "}
+            <span className="text-lime-300">
+              REACT, NEXT.JS, TYPESCRIPT, TAILWIND CSS
+            </span>{" "}
+            Ở PHÍA FRONTEND CÙNG{" "}
+            <span className="text-lime-300">
+              NODE.JS, NESTJS, FASTIFY, POSTGRESQL, MYSQL (PRISMA)
+            </span>{" "}
+            VÀ <span className="text-lime-300">SUPABASE</span> Ở PHÍA BACKEND.
+            MỤC TIÊU CỦA TÔI LÀ TẠO RA NHỮNG SẢN PHẨM GỌN GÀNG, DỄ SỬ DỤNG VÀ
+            HOÀN THIỆN HƠN MỖI NGÀY.
           </motion.p>
-
-
         </div>
       </div>
 
       <AboutAI />
       <AboutHighlights />
-
     </section>
   );
 };

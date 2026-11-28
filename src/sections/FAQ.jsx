@@ -18,7 +18,7 @@ const FAQ = () => {
           viewport={{ once: true }}
           className="text-4xl md:text-5xl font-bold text-right text-white mb-3 uppercase"
         >
-          Frequently <span className="text-lime-400">Asked Questions</span>
+          Câu hỏi <span className="text-lime-400">thường gặp</span>
         </motion.h2>
 
         <motion.p
@@ -27,8 +27,7 @@ const FAQ = () => {
           viewport={{ once: true }}
           className="text-gray-400 text-right mb-10 font-mono text-xs uppercase tracking-wider"
         >
-          Quick answers to common questions about my experience, skills and
-          availability.
+          Giải đáp nhanh các thắc mắc phổ biến về kinh nghiệm, kỹ năng và thời gian sẵn sàng làm việc của tôi.
         </motion.p>
       </div> 
       <div className="max-w-full mx-auto px-4 lg:px-8">

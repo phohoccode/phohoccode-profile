@@ -42,8 +42,8 @@ const Contact = () => {
 
       formDataToSend.append("access_key", import.meta.env.VITE_WEB3FORMS_TOKEN);
 
-      formDataToSend.append("subject", "Portfolio Inquiry Confirmation | SAJIN CL");
-      formDataToSend.append("from_name", "Portfolio Website");
+      formDataToSend.append("subject", "Xác nhận liên hệ Portfolio | NHAN QUỐC VIỆT");
+      formDataToSend.append("from_name", "Website Portfolio");
       formDataToSend.append("replyto", formData?.email);
 
 
@@ -58,17 +58,17 @@ const Contact = () => {
 
       if (data.success) {
         setStatus("success");
-        setMessage("Message sent successfully!");
+        setMessage("Gửi tin nhắn thành công!");
         setFormData({ name: "", email: "", inquiryType: "", message: "" });
       } else {
         setStatus("error");
-        setMessage(data.message || "Something went wrong");
+        setMessage(data.message || "Đã có lỗi xảy ra");
       }
 
 
     } catch (error) {
       setStatus("error");
-      setMessage("Something went wrong");
+      setMessage("Đã có lỗi xảy ra");
     }
     finally {
       setLoading(false);
@@ -84,8 +84,8 @@ const Contact = () => {
 
         <span
           className="absolute -top-5 right-10 text-gray-400 text-7xl font-bebas font-bold  opacity-20 pointer-events-none select-none hidden lg:block">
-          GET IN TOUCH
-          <span className="block text-2xl leading-tight tracking-[0.3em] text-center">FEEL FREE TO TALK</span>
+          LIÊN HỆ
+          <span className="block text-2xl leading-tight tracking-[0.3em] text-center">TRAO ĐỔI TỰ DO</span>
         </span>
 
         <motion.h1
@@ -94,13 +94,13 @@ const Contact = () => {
           viewport={{ once: true }}
           className="text-4xl md:text-5xl font-mono font-bold text-white mb-5"
         >
-          LET'S <span className="text-lime-300">CONNECT</span>
+          KẾT NỐI <span className="text-lime-300">CÙNG TÔI</span>
         </motion.h1>
 
         <div className="text-white mb-5 text-xs font-mono w-full">
           <Typewriter
             options={{
-              strings: ["Currently seeking job opportunities. Reach out to connect!".toUpperCase(),'CURRENTLY AVAILABLE FOR FREELANCE PROJECTS. REACH OUT TO CONNECT!'],
+              strings: ["HIỆN ĐANG TÌM KIẾM CƠ HỘI NGHỀ NGHIỆP. HÃY KẾT NỐI NGAY!", "SẴN SÀNG NHẬN DỰ ÁN FREELANCE. LIÊN HỆ ĐỂ TRAO ĐỔI!"],
               autoStart: true,
               loop: true,
               delay: 80,
@@ -139,7 +139,7 @@ const Contact = () => {
 
           <p className="relative text-xs text-lime-400 tracking-wide font-mono mt-5">
             <span className="inline-block w-2 h-2 bg-lime-400 rounded-full animate-[pulse_1s_linear_infinite] shadow-[0_0_8px_#84cc16] mr-2"></span>
-            AVAILABLE FOR WORK - FEEL FREE TO CONTACT ME
+            SẴN SÀNG LÀM VIỆC - ĐỪNG NGẦN NGẠI LIÊN HỆ VỚI TÔI
           </p>
 
         </div>
@@ -154,7 +154,7 @@ const Contact = () => {
           >
             <div>
               <label className="block text-xs font-mono text-lime-200 mb-1">
-                {'>'} NAME
+                {'>'} HỌ TÊN
               </label>
               <input
                 type="text"
@@ -163,7 +163,7 @@ const Contact = () => {
                 required
                 value={formData.name}
                 onChange={handleChange}
-                placeholder="your name"
+                placeholder="tên của bạn"
                 className="w-full border font-mono text-gray-300 text-sm py-4 border-gray-800 px-4 focus:outline-none focus:ring-2 focus:ring-lime-400"
               />
             </div>
@@ -179,14 +179,14 @@ const Contact = () => {
                 required
                 value={formData.email}
                 onChange={handleChange}
-                placeholder="your@gmail.com"
+                placeholder="email@gmail.com"
                 className="w-full border font-mono text-gray-300 py-4 text-xs border-gray-800 px-4 focus:outline-none focus:ring-2 focus:ring-lime-400"
               />
             </div>
 
             <div>
               <label className="block text-xs font-mono text-lime-200 mb-1">
-               {'>'} INQUIRY_TYPE 
+               {'>'} LOẠI YÊU CẦU 
               </label>
 
               <select
@@ -196,19 +196,19 @@ const Contact = () => {
                 onChange={handleChange}
                 className="w-full border text-gray-500 font-mono py-3 text-sm border-gray-800 px-3 bg-stone-950 focus:outline-none focus:ring-2 focus:ring-lime-400"
               >
-                <option value="">select an option</option>
-                <option value="HR / Recruitment">
-                  HR / Recruitment
+                <option value="">chọn một tùy chọn</option>
+                <option value="Tuyển dụng / Nhân sự">
+                  Tuyển dụng / Nhân sự
                 </option>
-                <option value="Client / Project Inquiry">
-                  Client / Project Inquiry
+                <option value="Khách hàng / Dự án Freelance">
+                  Khách hàng / Dự án Freelance
                 </option>
               </select>
             </div>
 
             <div>
               <label className="block text-xs font-mono text-lime-200 mb-1">
-                {'>'} MESSAGE 
+                {'>'} NỘI DUNG 
               </label>
               <textarea
                 rows="4"
@@ -216,7 +216,7 @@ const Contact = () => {
                 autoComplete="off"
                 value={formData.message}
                 onChange={handleChange}
-                placeholder="write your message here..."
+                placeholder="viết tin nhắn của bạn tại đây..."
                 className="w-full border border-gray-800 font-mono text-gray-300 text-sm px-4 py-2 focus:outline-none focus:ring-2 focus:ring-lime-400"
               ></textarea>
             </div>
@@ -226,13 +226,13 @@ const Contact = () => {
               type="submit"
               className="w-full bg-lime-400 font-mono  text-black py-2  hover:shadow-[0_0_15px_#84ff00] transition duration-200  cursor-pointer"
             >
-              {loading ? 'SENDING...' : 'SEND MESSAGE'}
+              {loading ? 'ĐANG GỬI...' : 'GỬI TIN NHẮN'}
             </button>
             <p className="mt-2 text-xs font-mono text-gray-400 text-center">
-              If you experience any issues with the contact form, please reach out to me directly via
+              Nếu bạn gặp sự cố khi gửi biểu mẫu liên hệ, vui lòng liên hệ trực tiếp với tôi qua
               <a
                 className="text-lime-300 underline ml-2 "
-                href="https://mail.google.com/mail/?view=cm&fs=1&to=sajincl.dev@gmail.com&su=Hiring%20Inquiry&body=Hi%20Sajin,%0A%0AI%20would%20like%20to%20discuss%20a%20job%20opportunity%20with%20you.">Email</a>.</p>
+                href="https://mail.google.com/mail/?view=cm&fs=1&to=phodev.test@gmail.com&su=Li%C3%AAn%20h%E1%BB%87%20tuy%E1%BB%83n%20d%E1%BB%A5ng&body=Xin%20ch%C3%A0o%20Nhan%20Qu%E1%BB%91c%20Vi%E1%BB%87t%2C%0A%0AT%C3%B4i%20mu%E1%BB%91n%20trao%20%C4%91%E1%BB%95i%20v%E1%BB%81%20m%E1%BB%99t%20c%C6%A1%20h%E1%BB%99i%20h%E1%BB%A3p%20t%C3%A1c%20c%C3%B9ng%20b%E1%BA%A1n.">Email</a>.</p>
           </form>
 
           {message && (

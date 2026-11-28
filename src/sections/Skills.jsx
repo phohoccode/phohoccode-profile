@@ -13,8 +13,8 @@ const Skills = () => {
           viewport={{ once: true }}
           className="text-4xl md:text-5xl font-mono font-bold text-white group"
         >
-          <span className="text-white group-hover:text-lime-400 transition duration-300">SKILLS</span>
-          <span className="text-gray-400"> &</span> <span className="text-lime-400 group-hover:text-white transition duration-300">TECHNOLOGY</span>
+          <span className="text-white group-hover:text-lime-400 transition duration-300">KỸ NĂNG</span>
+          <span className="text-gray-400"> &</span> <span className="text-lime-400 group-hover:text-white transition duration-300">CÔNG NGHỆ</span>
         </motion.h1>
 
         <motion.p
@@ -26,7 +26,7 @@ const Skills = () => {
           <span
             className="text-gray-400 text-xs font-mono"
           >
-            I SPECIALIZE IN THE FOLLOWING TECHNOLOGIES
+            TÔI CHUYÊN SÂU CÁC CÔNG NGHỆ SAU ĐÂY
           </span>
         </motion.p>
 
@@ -40,7 +40,7 @@ const Skills = () => {
 
           {/* Proficiency */}
           <div className="proficiecy-container p-2">
-            <h2 className="text-lime-300 text-xs mb-5 font-mono">PROFICIENCY</h2>
+            <h2 className="text-lime-300 text-xs mb-5 font-mono">MỨC ĐỘ THÀNH THẠO</h2>
             {PROFICIENCY_DATA.map((prof, idx) => (
               <div
                 key={idx}
@@ -66,7 +66,7 @@ const Skills = () => {
           {/* Frontend skills*/}
           <div className="frontend-skills-container px-5 py-2">
             <h2 className="text-lime-300 text-xs mb-5 font-mono">
-              sajin.cl@dev : ~$
+              nhanquocviet@dev : ~$
               <span className="text-white"> ls skills/frontend</span>
             </h2>
             <div className="flex flex-wrap gap-2">
@@ -90,7 +90,7 @@ const Skills = () => {
           {/* Backend skills*/}
           <div className="backend-skills-container px-5 py-2">
             <h2 className="text-lime-300 text-xs mb-5 font-mono">
-               sajin.cl@dev : ~$
+               nhanquocviet@dev : ~$
               <span className="text-white"> ls skills/backend</span>
             </h2>
             <div className="flex flex-wrap gap-2">
@@ -113,7 +113,7 @@ const Skills = () => {
 
           {/* SERVICES & INTEGRATIONS */}
           <div className="service-integrations-container p-2">
-            <h2 className="text-lime-300 text-xs mb-5 font-mono">SERVICES & INTEGRATIONS</h2>
+            <h2 className="text-lime-300 text-xs mb-5 font-mono">DỊCH VỤ & TÍCH HỢP</h2>
             <div className="flex flex-wrap gap-2">
               {SERVICE_INTEGRATIONS_DATA.map((service, idx) => (
                 <motion.span
@@ -132,7 +132,7 @@ const Skills = () => {
 
           {/* Dev Tools */}
           <div className="dev-tools-container px-5 py-2">
-            <h2 className="text-lime-300 text-xs mb-5 font-mono">DEV TOOLS & PLATFORM</h2>
+            <h2 className="text-lime-300 text-xs mb-5 font-mono">CÔNG CỤ & NỀN TẢNG</h2>
             <div className="flex flex-wrap gap-2">
               {SKILLS_DATA.tools.map((tool, idx) => (
                 <motion.span

@@ -1,371 +1,507 @@
-import { FaGithub, FaGitlab, FaLinkedin, FaWhatsapp, FaLinux } from "react-icons/fa";
+import { FaGithub, FaGitlab, FaLinux } from "react-icons/fa";
 import {
-  SiDocsify, SiLeetcode, SiPostman, SiHtml5, SiJavascript, SiTypescript, SiReact, SiNextdotjs, SiExpress, SiTailwindcss, SiBootstrap, SiFigma, SiVercel, SiMongodb, SiGithub, SiHandlebarsdotjs, SiSubstack, SiGsap
+  SiPostman,
+  SiTypescript,
+  SiReact,
+  SiNextdotjs,
+  SiTailwindcss,
+  SiGithub,
+  SiSupabase,
+  SiCloudflare,
+  SiNginx,
+  SiNestjs,
+  SiPrisma,
+  SiSocketdotio,
+  SiSwagger,
+  SiTelegram,
+  SiShadcnui,
+  SiZod,
+  SiPwa,
+  SiSharp,
+  SiLucide,
+  SiFastify,
+  SiPostgresql,
+  SiRedis,
+  SiDocker,
+  SiFramer,
+  SiVitest,
+  SiPnpm,
+  SiJest,
+  SiLetsencrypt,
+  SiThreedotjs,
+  SiVite,
+  SiEslint,
+  SiSvg,
 } from "react-icons/si";
 import { IoLogoCss3 } from "react-icons/io5";
 import { GrMysql } from "react-icons/gr";
 import { VscVscode } from "react-icons/vsc";
 import { FaNodeJs } from "react-icons/fa6";
-import { TbBrandVite } from "react-icons/tb";
 import { MdAttachEmail, MdOutlineWifiCalling3 } from "react-icons/md";
-import { AiFillWindows } from "react-icons/ai";
 
-
-let searchQuery = "who is sajin cl";
+let searchQuery = "Nhan Quốc Việt là ai";
 
 let encodedQuery = encodeURIComponent(searchQuery);
 
 const chatGPTLink = `https://chatgpt.com/?q=${encodedQuery}`;
-const perplexityLink = `https://www.perplexity.ai/search?q=${encodedQuery}`;
 const claudeLink = `https://claude.ai/new?q=${encodedQuery}`;
 const googleAILink = `https://www.google.com/search?q=${encodedQuery}&udm=50`;
 
-
 export const AI_DATA = [
-  { id: 1, name: 'perplexity', width: 45, path: '/perplexity-logo.svg', link: perplexityLink },
-  { id: 2, name: 'Ask Claude (press Enter to send)', width: 50, path: '/claude-ai-logo.svg', link: claudeLink },
-  { id: 3, name: 'Ask chatgpt (press Enter to send)', width: 50, path: '/chatgpt-logo.svg', link: chatGPTLink },
-  { id: 4, name: 'google ai', width: 50, path: '/gemini-logo.svg', link: googleAILink },
+  {
+    id: 1,
+    name: "Hỏi Claude (nhấn Enter để gửi)",
+    width: 50,
+    path: "/claude-ai-logo.svg",
+    link: claudeLink,
+  },
+  {
+    id: 2,
+    name: "Hỏi ChatGPT (nhấn Enter để gửi)",
+    width: 50,
+    path: "/chatgpt-logo.svg",
+    link: chatGPTLink,
+  },
+  {
+    id: 3,
+    name: "Google AI",
+    width: 50,
+    path: "/gemini-logo.svg",
+    link: googleAILink,
+  },
 ];
-
-
 
 export const NAV_LINKS = [
-  { name: "HOME", href: "/#hero" },
-  { name: "ABOUT", href: "#about" },
-  { name: "SKILLS", href: "#skills" },
-  { name: "PROJECTS", href: "#projects" },
-  { name: "BLOG", href: "/blog" },
-  { name: "CONTACT", href: "#contact" },
+  { name: "TRANG CHỦ", href: "/#hero" },
+  { name: "VỀ TÔI", href: "#about" },
+  { name: "KỸ NĂNG", href: "#skills" },
+  { name: "DỰ ÁN", href: "#projects" },
+  { name: "LIÊN HỆ", href: "#contact" },
 ];
-
 
 /* --------------------------------------------------Social Links------------------------------------------------------------------- */
 export const SOCIAL_LINKS = [
-  { icon: FaGithub, href: "https://github.com/sajin-cl", name: 'Github' },
-  { icon: FaGitlab, href: "https://gitlab.com/sajin-cl", name: 'Gitlab' },
-  { icon: FaLinkedin, href: "https://www.linkedin.com/in/sajincl/", name: 'Linkedin' },
-  { icon: SiSubstack, href: "https://sajincl.substack.com/p/looking-for-a-freelance-web-developer", name: 'Substack Blog' },
-  { icon: SiLeetcode, href: "https://leetcode.com/u/sajin-cl/", name: 'Leetcode' },
-  { icon: FaWhatsapp, href: "https://wa.me/918056825814", name: 'WhatsApp' },
+  { icon: FaGithub, href: "https://github.com/phohoccode", name: "Github" },
   {
     icon: MdAttachEmail,
-    href: "https://mail.google.com/mail/?view=cm&fs=1&to=sajincl.dev@gmail.com&su=Hiring%20Inquiry&body=Hi%20Sajin,%0A%0AI%20would%20like%20to%20discuss%20a%20job%20opportunity%20with%20you.",
-    name: 'sajincl.dev@gmail.com'
+    href: "https://mail.google.com/mail/?view=cm&fs=1&to=phodev.test@gmail.com&su=Li%C3%AAn%20h%E1%BB%87%20tuy%E1%BB%83n%20d%E1%BB%A5ng&body=Xin%20ch%C3%A0o%20Nhan%20Qu%E1%BB%91c%20Vi%E1%BB%87t%2C%0A%0AT%C3%B4i%20mu%E1%BB%91n%20trao%20%C4%91%E1%BB%95i%20v%E1%BB%81%20m%E1%BB%99t%20c%C6%A1%20h%E1%BB%99i%20h%E1%BB%A3p%20t%C3%A1c%20c%C3%B9ng%20b%E1%BA%A1n.",
+    name: "phodev.test@gmail.com",
   },
-  { icon: MdOutlineWifiCalling3, href: "tel:+918056825814", name: '+91 8056 8258 14' }
+  {
+    icon: MdOutlineWifiCalling3,
+    href: "tel:+84789648381",
+    name: "+84 789648381",
+  },
 ];
 
 /* --------------------------------------------------Contact Details------------------------------------------------------------------- */
 export const CONTACT_DETAILS_DATA = [
-  { label: 'EMAIL', href: 'sajincl.dev@gmail.com', icon: MdAttachEmail },
-  { label: 'MOBILE NO', href: '+91 8056 8258 14', icon: MdOutlineWifiCalling3 },
-  { label: 'GITHUB', href: 'github.com/sajin-cl', icon: FaGithub },
-  { label: 'LINKEDIN', href: 'linkedin.com/in/sajincl', icon: FaLinkedin },
+  { label: "EMAIL", href: "phodev.test@gmail.com", icon: MdAttachEmail },
+  {
+    label: "SỐ ĐIỆN THOẠI",
+    href: "+84 789648381",
+    icon: MdOutlineWifiCalling3,
+  },
+  { label: "GITHUB", href: "github.com/phohoccode", icon: FaGithub },
 ];
-
-
-/* --------------------------------------------------Counting Details------------------------------------------------------------------- */
-export const PROJECT_COUNT = 10;
-export const LEETCODE_PORBLEMS_COUNT = 100;
-export const FREELANCE_PROJECT_COUNT = 3;
-
-export const CODING_PROFILE_DATA = [
-  { title: 'LINKEDIN CONNECTIONS', count: 1700 },
-  { title: 'GITHUB REPO', count: 20 },
-  { title: 'LEETCODE PROBLEMS', count: LEETCODE_PORBLEMS_COUNT },
-  { title: 'TOTAL PROJECTS', count: PROJECT_COUNT },
-  { title: 'FREELANCE PROJECT', count: FREELANCE_PROJECT_COUNT },
-];
-
 
 /* --------------------------------------------------Tech Stack------------------------------------------------------------------- */
 export const SKILLS_DATA = {
   tools: [
+    { name: "Docker", color: "#2496ED", icon: SiDocker, isVisible: true },
+    { name: "Docker Compose", color: null, icon: null, isVisible: false },
+    { name: "Nginx", color: "#009639", icon: SiNginx, isVisible: true },
+    { name: "Let's Encrypt", color: "#003A70", icon: SiLetsencrypt, isVisible: true },
+    { name: "Cloudflare R2", color: "#F38020", icon: SiCloudflare, isVisible: true },
+    { name: "pnpm Monorepo", color: "#F69220", icon: SiPnpm, isVisible: true },
+    { name: "Vitest", color: "#6E9F18", icon: SiVitest, isVisible: true },
+    { name: "Jest", color: "#C21325", icon: SiJest, isVisible: true },
+    { name: "Playwright", color: null, icon: null, isVisible: false },
+    { name: "Vite", color: "#646CFF", icon: SiVite, isVisible: true },
+    { name: "Linux (VPS)", color: "#FFFFFF", icon: FaLinux, isVisible: true },
+    { name: "GitHub", color: "#FFFFFF", icon: SiGithub, isVisible: true },
     { name: "VS Code", color: "#007ACC", icon: VscVscode, isVisible: true },
     { name: "Postman", color: "#FF6C37", icon: SiPostman, isVisible: true },
-    { name: "GitHub", color: "#FFFFFF", icon: SiGithub, isVisible: true },
-    { name: "Gitlab", color: "#FF6C37", icon: FaGitlab, isVisible: true },
-    { name: "Figma", color: "#FF007F", icon: SiFigma, isVisible: true },
-    { name: "Vercel", color: "#FFFFFF", icon: SiVercel, isVisible: true },
-    { name: "Docsify", color: "#00FF00", icon: SiDocsify, isVisible: true },
-    { name: "Windows", color: "#0078D4", icon: AiFillWindows, isVisible: true },
-    { name: "Linux", color: "#FFFFFF", icon: FaLinux, isVisible: true }
   ],
   techStack: [
-    { name: "HTML", color: "#FF5733", type: 'Frontend', icon: SiHtml5, isVisible: true },
-    { name: "CSS", color: "#2965F1", type: 'Frontend', icon: IoLogoCss3, isVisible: true },
-    { name: "Bootstrap", color: "#7952B3", type: 'Frontend', icon: SiBootstrap, isVisible: true },
-    { name: "Tailwind CSS", color: "#06B6D4", type: 'Frontend', icon: SiTailwindcss, isVisible: true },
-    { name: "GSAP", color: "#88CE02", type: 'Frontend', icon: SiGsap, isVisible: true },
-    { name: "JavaScript", color: "#F7DF1E", type: 'Frontend', icon: SiJavascript, isVisible: true },
-    { name: "TypeScript", color: "#2965F1", type: 'Frontend', icon: SiTypescript, isVisible: true },
-    { name: "React.js", color: "#61DAFB", type: 'Frontend', icon: SiReact, isVisible: true },
-    { name: "Next.js", color: "#FFF", type: 'Frontend', icon: SiNextdotjs, isVisible: true },
-    { name: "Redux", color: null, type: 'Frontend', icon: null, isVisible: false },
-    { name: "Node.js", color: "#00FF00", type: 'Backend', icon: FaNodeJs, isVisible: true },
-    { name: "Express.js", color: "#FFF", type: 'Backend', icon: SiExpress, isVisible: true },
-    { name: "MySQL", color: "#00758F", type: 'Backend', icon: GrMysql, isVisible: true },
-    { name: "MongoDB", color: "#47A248", type: 'Backend', icon: SiMongodb, isVisible: true },
-    { name: "Mongoose", color: null, type: 'Backend', icon: null, isVisible: false },
-  ]
+    {
+      name: "Next.js",
+      color: "#FFF",
+      type: "Frontend",
+      icon: SiNextdotjs,
+      isVisible: true,
+    },
+    {
+      name: "React",
+      color: "#61DAFB",
+      type: "Frontend",
+      icon: SiReact,
+      isVisible: true,
+    },
+    {
+      name: "TypeScript",
+      color: "#3178C6",
+      type: "Frontend",
+      icon: SiTypescript,
+      isVisible: true,
+    },
+    {
+      name: "Tailwind CSS",
+      color: "#06B6D4",
+      type: "Frontend",
+      icon: SiTailwindcss,
+      isVisible: true,
+    },
+    {
+      name: "shadcn/ui",
+      color: "#FFFFFF",
+      type: "Frontend",
+      icon: SiShadcnui,
+      isVisible: true,
+    },
+    {
+      name: "Lucide React",
+      color: "#F56565",
+      type: "Frontend",
+      icon: SiLucide,
+      isVisible: true,
+    },
+    {
+      name: "Framer Motion",
+      color: "#0055FF",
+      type: "Frontend",
+      icon: SiFramer,
+      isVisible: true,
+    },
+    {
+      name: "Three.js",
+      color: "#FFFFFF",
+      type: "Frontend",
+      icon: SiThreedotjs,
+      isVisible: true,
+    },
+    {
+      name: "PWA",
+      color: "#5A0FC8",
+      type: "Frontend",
+      icon: SiPwa,
+      isVisible: true,
+    },
+    {
+      name: "Node.js",
+      color: "#339933",
+      type: "Backend",
+      icon: FaNodeJs,
+      isVisible: true,
+    },
+    {
+      name: "NestJS",
+      color: "#E0234E",
+      type: "Backend",
+      icon: SiNestjs,
+      isVisible: true,
+    },
+    {
+      name: "Fastify",
+      color: "#FFFFFF",
+      type: "Backend",
+      icon: SiFastify,
+      isVisible: true,
+    },
+    {
+      name: "PostgreSQL",
+      color: "#4169E1",
+      type: "Backend",
+      icon: SiPostgresql,
+      isVisible: true,
+    },
+    {
+      name: "MySQL",
+      color: "#00758F",
+      type: "Backend",
+      icon: GrMysql,
+      isVisible: true,
+    },
+    {
+      name: "Prisma",
+      color: "#FFFFFF",
+      type: "Backend",
+      icon: SiPrisma,
+      isVisible: true,
+    },
+    {
+      name: "Supabase",
+      color: "#3ECF8E",
+      type: "Backend",
+      icon: SiSupabase,
+      isVisible: true,
+    },
+    {
+      name: "Redis",
+      color: "#DC382D",
+      type: "Backend",
+      icon: SiRedis,
+      isVisible: true,
+    },
+    {
+      name: "Socket.IO",
+      color: "#FFFFFF",
+      type: "Backend",
+      icon: SiSocketdotio,
+      isVisible: true,
+    },
+    {
+      name: "Zod",
+      color: "#3E67B1",
+      type: "Backend",
+      icon: SiZod,
+      isVisible: true,
+    },
+    {
+      name: "grammY (Telegram Bot)",
+      color: "#26A5E4",
+      type: "Backend",
+      icon: SiTelegram,
+      isVisible: true,
+    },
+    {
+      name: "Swagger (OpenAPI)",
+      color: "#85EA2D",
+      type: "Backend",
+      icon: SiSwagger,
+      isVisible: true,
+    },
+    {
+      name: "Sharp",
+      color: "#99CC00",
+      type: "Backend",
+      icon: SiSharp,
+      isVisible: true,
+    },
+    {
+      name: "Jest",
+      color: "#C21325",
+      type: "Backend",
+      icon: SiJest,
+      isVisible: false,
+    },
+  ],
 };
 
-
 export const PROFICIENCY_DATA = [
-  { name: 'React.js / Next.js', percentage: 82 },
-  { name: 'Node.js / Express.js', percentage: 80 },
-  { name: 'MongoDB / Mongoose ODM', percentage: 85 },
-  { name: 'Tailwind CSS', percentage: 83 },
-  { name: 'SEO Optimization', percentage: 63 },
-  { name: 'TypeScript', percentage: 15 },
+  { name: "React.js / Next.js", percentage: 86 },
+  { name: "Node.js / NestJS / Fastify", percentage: 86 },
+  { name: "PostgreSQL / MySQL / Prisma", percentage: 84 },
+  { name: "Tailwind CSS", percentage: 85 },
+  { name: "TypeScript", percentage: 82 },
+  { name: "Docker / Nginx / DevOps", percentage: 75 },
+  { name: "Tối ưu hóa SEO", percentage: 78 },
 ];
 
 export const SERVICE_INTEGRATIONS_DATA = [
-  { id: 1, name: 'Password Hashing' },
-  { id: 2, name: 'JWT/Session Auth' },
-  { id: 3, name: 'Restful APIs' },
-  { id: 4, name: 'Cloudinary' },
-  { id: 5, name: 'Cashfree Payment' },
-  { id: 6, name: 'Vercel' },
+  { id: 1, name: "Mã hóa dữ liệu (AES-256-GCM / bcrypt / HMAC)" },
+  { id: 2, name: "Xác thực JWT / Passport / OAuth2 / OIDC" },
+  { id: 3, name: "Supabase Auth & Realtime" },
+  { id: 4, name: "Google / Zalo OAuth" },
+  { id: 5, name: "RESTful API & Webhook / Idempotency" },
+  { id: 6, name: "Cloudflare R2 (AWS SDK S3)" },
+  { id: 7, name: "payOS & VietQR (NAPAS 247)" },
+  { id: 8, name: "Web Push (VAPID) & Firebase FCM" },
+  { id: 9, name: "OpenAI SDK" },
+  { id: 10, name: "Zalo Mini App & Meta Messenger" },
+  { id: 11, name: "Telegram Bot API (grammY)" },
+  { id: 12, name: "Nodemailer (SMTP) & Web Audio" },
+  { id: 13, name: "In nhiệt ESC/POS" },
+  { id: 14, name: "SumiStore / CanBoSo / Vuavia API" },
 ];
-
 
 /* --------------------------------------------------Project  Details------------------------------------------------------------------- */
 export const PROJECTS_DATA = [
   {
     no: "01",
-    bannerName: "Cherrys Honey",
-    name: "Cherrys Honey E-commerce",
-    category: "Freelance Project",
-    timeline: "May 2026 - May 2026",
-    description: "Premium honey e-commerce platform with secure payment integration, product catalog management, and responsive user experience.",
-    hashtags: [
-      "https://cherryshoney.com",
-    ],
-    image: "https://res.cloudinary.com/dpc9p1npw/image/upload/f_auto,q_auto/Thumbnail_xvg9zq.web",
+    bannerName: "PHODEV",
+    name: "PHODEV — MARKETPLACE MÃ NGUỒN",
+    category: "Full Stack · NestJS & Next.js",
+    timeline: "2026 - Đang nâng cấp",
+    description:
+      "Marketplace mua bán source code, template và UI kits xây dựng với NestJS, Next.js, React 19, MySQL (Prisma), Socket.IO, payOS, Cloudflare R2, Swagger, Google OAuth, Zalo/Messenger/Telegram & OpenAI.",
+    hashtags: ["https://phodev.xyz"],
+    image: "https://phodev.xyz/images/android-chrome-512x512.png",
     skills: [
-      { name: "Next.js", color: "#FFF", icon: SiNextdotjs },
+      { name: "Next.js (App Router)", color: "#FFFFFF", icon: SiNextdotjs },
+      { name: "React 19", color: "#61DAFB", icon: SiReact },
+      { name: "TypeScript", color: "#3178C6", icon: SiTypescript },
       { name: "Tailwind CSS", color: "#06B6D4", icon: SiTailwindcss },
-      { name: "MongoDB", color: "#47A248", icon: SiMongodb },
+      { name: "NestJS", color: "#E0234E", icon: SiNestjs },
+      { name: "Node.js 22", color: "#339933", icon: FaNodeJs },
+      { name: "MySQL", color: "#00758F", icon: GrMysql },
+      { name: "Prisma", color: "#FFFFFF", icon: SiPrisma },
+      { name: "Socket.IO", color: "#FFFFFF", icon: SiSocketdotio },
+      { name: "Cloudflare R2", color: "#F38020", icon: SiCloudflare },
+      { name: "Swagger (OpenAPI)", color: "#85EA2D", icon: SiSwagger },
+      { name: "Telegram Bot API", color: "#26A5E4", icon: SiTelegram },
     ],
     github: null,
-    live: "https://www.cherryshoney.com",
+    live: "https://phodev.xyz/",
   },
   {
     no: "02",
-    bannerName: "AK Decoration",
-    name: "AK DECORATION SERVICE",
-    category: "Freelance Project",
-    timeline: "Mar 2026 - Mar 2026",
-    description: "Business website for event decoration services featuring service showcases, gallery sections, and customer inquiry options.",
-    hashtags: [
-      "https://ak-decoration.vercel.app",
-    ],
-    image: "https://res.cloudinary.com/dpc9p1npw/image/upload/f_auto,q_auto/project5_faz4ak.webp",
+    bannerName: "PhoStore",
+    name: "PHOSTORE — PHÂN PHỐI TÀI NGUYÊN SỐ",
+    category: "Full Stack · Fastify & Next.js 15",
+    timeline: "2026 - Đang vận hành",
+    description:
+      "Nền tảng phân phối tài nguyên số & đồng bộ Telegram/Website xây dựng với pnpm workspace, Next.js 15, React 18, TypeScript, Tailwind CSS, Fastify, grammY, PostgreSQL 16, Redis 7, Supabase Auth, payOS, Vitest, Playwright, Docker & Nginx.",
+    hashtags: ["https://phostore.shop"],
+    image: "https://phostore.shop/icons/icon-192x192.png",
     skills: [
-      { name: "Nextjs", color: "#fff", icon: SiNextdotjs },
+      { name: "Next.js 15", color: "#FFFFFF", icon: SiNextdotjs },
+      { name: "React 18", color: "#61DAFB", icon: SiReact },
+      { name: "TypeScript", color: "#3178C6", icon: SiTypescript },
       { name: "Tailwind CSS", color: "#06B6D4", icon: SiTailwindcss },
-
+      { name: "Framer Motion", color: "#0055FF", icon: SiFramer },
+      { name: "Fastify", color: "#FFFFFF", icon: SiFastify },
+      { name: "Node.js", color: "#339933", icon: FaNodeJs },
+      { name: "PostgreSQL 16", color: "#4169E1", icon: SiPostgresql },
+      { name: "Redis 7", color: "#DC382D", icon: SiRedis },
+      { name: "Supabase Auth", color: "#3ECF8E", icon: SiSupabase },
+      { name: "grammY (Telegram Bot)", color: "#26A5E4", icon: SiTelegram },
+      { name: "Docker & Compose", color: "#2496ED", icon: SiDocker },
+      { name: "Nginx", color: "#009639", icon: SiNginx },
+      { name: "Vitest", color: "#6E9F18", icon: SiVitest },
+      { name: "pnpm workspace", color: "#F69220", icon: SiPnpm },
     ],
-    github: "https://github.com/sajin-cl/AK-Decoration-NextJS",
-    live: "https://ak-decoration.vercel.app/",
+    github: null,
+    live: "https://phostore.shop/",
   },
   {
     no: "03",
-    bannerName: "Power House",
-    name: "MULTI VENDOR GROCERY ECOMMERCE",
-    category: "MERN Stack Project",
-    timeline: "Jan 2026 - jan 2026",
-    description: "Multi-vendor grocery marketplace with vendor management, JWT authentication, shopping cart functionality, and order processing.",
-    hashtags: [
-      "https://power-house-ecommerce.vercel.app",
-    ],
-    image: "https://res.cloudinary.com/dpc9p1npw/image/upload/f_auto,q_auto/project2_pmfqti.webp",
+    bannerName: "Phở Việt",
+    name: "PHỞ VIỆT — ĐẶT MÓN BẰNG QR",
+    category: "Ứng Dụng Web F&B · PWA",
+    timeline: "2026 - Đang vận hành",
+    description:
+      "Hệ thống đặt món bằng mã QR tại bàn & mang đi xây dựng với Next.js (App Router), React, TypeScript, Node.js, Tailwind CSS, shadcn/ui, Zod, Sharp, QRCode, Service Worker (PWA) và Web Audio.",
+    hashtags: ["https://phoviet.work"],
+    image: "https://phoviet.work/social/share-1200x630.png",
     skills: [
-      { name: "Bootstrap", color: "#7952B3", icon: SiBootstrap },
+      { name: "Next.js (App Router)", color: "#FFFFFF", icon: SiNextdotjs },
       { name: "React", color: "#61DAFB", icon: SiReact },
-      { name: "Node", color: "#00FF00", icon: FaNodeJs },
-      { name: "Express", color: "#FFF", icon: SiExpress },
-      { name: "MongoDB", color: "#47A248", icon: SiMongodb },
-      { name: "Vite", color: "#FFFF00", icon: TbBrandVite },
+      { name: "TypeScript", color: "#3178C6", icon: SiTypescript },
+      { name: "Node.js", color: "#339933", icon: FaNodeJs },
+      { name: "Tailwind CSS", color: "#06B6D4", icon: SiTailwindcss },
+      { name: "shadcn/ui", color: "#FFFFFF", icon: SiShadcnui },
+      { name: "Lucide React", color: "#F56565", icon: SiLucide },
+      { name: "Zod", color: "#3E67B1", icon: SiZod },
+      { name: "Sharp", color: "#99CC00", icon: SiSharp },
+      { name: "Service Worker (PWA)", color: "#5A0FC8", icon: SiPwa },
     ],
-    github: "https://github.com/sajin-cl/Multi-Vendor-Grocery-Ecommerce-Vite-React",
-    live: "https://power-house-ecommerce.vercel.app/",
+    github: null,
+    live: "https://phoviet.work/",
   },
   {
     no: "04",
-    bannerName: "Instagram",
-    name: "INSTAGRAM CLONE UI",
-    category: "Frontend Project",
-    timeline: "Mar 2026 - Mar 2026",
-    description: "Instagram-inspired social media interface featuring stories, post feeds, likes, and a fully responsive design.",
-    hashtags: [
-      "https://social-media-clone-with-vite-react.vercel.app",
-    ],
-    image: "https://res.cloudinary.com/dpc9p1npw/image/upload/f_auto,q_auto/project3_hzbt7d.webp",
+    bannerName: "Birthday 3D",
+    name: "HAPPY BIRTHDAY — 3D INTERACTIVE",
+    category: "3D Web · Vinext & Three.js",
+    timeline: "Tháng 09/2026",
+    description:
+      "Trang web chúc mừng sinh nhật 3D tương tác xây dựng với React, Vinext (Next.js trên Vite), TypeScript, Node.js, Tailwind CSS, shadcn/ui, Base UI, Three.js (R3F/Drei), Framer Motion, Recharts, Embla Carousel, Supabase (PostgreSQL), Cloudflare Workers (Wrangler), Oxlint & Oxfmt.",
+    hashtags: ["https://birthday-midnight-wish.phophoccode.chatgpt.site"],
+    image: null,
     skills: [
+      { name: "Three.js (R3F / Drei)", color: "#FFFFFF", icon: SiThreedotjs },
       { name: "React", color: "#61DAFB", icon: SiReact },
+      { name: "Vinext (Next.js)", color: "#FFFFFF", icon: SiNextdotjs },
+      { name: "Vite", color: "#646CFF", icon: SiVite },
+      { name: "TypeScript", color: "#3178C6", icon: SiTypescript },
+      { name: "Node.js", color: "#339933", icon: FaNodeJs },
       { name: "Tailwind CSS", color: "#06B6D4", icon: SiTailwindcss },
-      { name: "Typescript", color: "#2965F1", icon: SiTypescript },
-      { name: "Vite", color: "#FFFF00", icon: TbBrandVite },
-
+      { name: "shadcn/ui & Base UI", color: "#FFFFFF", icon: SiShadcnui },
+      { name: "Lucide React", color: "#F56565", icon: SiLucide },
+      { name: "Framer Motion", color: "#0055FF", icon: SiFramer },
+      { name: "Supabase (PostgreSQL)", color: "#3ECF8E", icon: SiSupabase },
+      { name: "PostgreSQL", color: "#4169E1", icon: SiPostgresql },
+      { name: "Cloudflare Workers & Wrangler", color: "#F38020", icon: SiCloudflare },
     ],
-    github: "https://github.com/sajin-cl/Social_Media_Clone_with_VITE_React_and_TypeScript",
-    live: "https://social-media-clone-with-vite-react.vercel.app/",
+    github: "https://github.com/phohoccode/happy-birthday-threejs",
+    live: "https://birthday-midnight-wish.phophoccode.chatgpt.site/",
   },
   {
     no: "05",
-    bannerName: "Client Portfolio",
-    name: "PORTFOLIO WEBSITE",
-    category: "Freelance Project",
-    timeline: "Apr 2026 - Apr 2026",
-    description: "Modern portfolio website designed for a UX/UI designer, showcasing projects, services, and contact information with a responsive layout.",
-    hashtags: [
-      "https://sanjeev-kumar-portfolio.vercel.app",
-    ],
-    image: "https://res.cloudinary.com/dpc9p1npw/image/upload/f_auto,q_auto/Thumbnail_1_glhjbu.webp",
+    bannerName: "October 20",
+    name: "OCTOBER 20 — THIỆP QUÀ TẶNG 20/10",
+    category: "Web Tương Tác · Next.js Static Export",
+    timeline: "Tháng 10/2026",
+    description:
+      "Thiệp chúc mừng và trải nghiệm mở hộp quà tương tác nhân ngày Phụ nữ Việt Nam 20/10, xây dựng với Next.js (App Router, Static Export), React, TypeScript, CSS Animations, SVG, Node.js, Playwright và ESLint.",
+    hashtags: ["https://lgtcute.berryjam19.chatgpt.site"],
+    image: null,
     skills: [
+      { name: "Next.js (App Router, Static Export)", color: "#FFFFFF", icon: SiNextdotjs },
       { name: "React", color: "#61DAFB", icon: SiReact },
-      { name: "Tailwind CSS", color: "#06B6D4", icon: SiTailwindcss },
-      { name: "Vite", color: "#FFFF00", icon: TbBrandVite }
+      { name: "TypeScript", color: "#3178C6", icon: SiTypescript },
+      { name: "CSS (CSS Animations)", color: "#2965F1", icon: IoLogoCss3 },
+      { name: "SVG", color: "#FFB13B", icon: SiSvg },
+      { name: "Node.js", color: "#339933", icon: FaNodeJs },
+      { name: "ESLint", color: "#4B32C3", icon: SiEslint },
     ],
-    github: null,
-    live: "https://sanjeev-kumar-portfolio.vercel.app/",
-  },
-  {
-    no: "06",
-    bannerName: "E-commerce",
-    name: "ECOMMERCE WEBSITE",
-    category: "full stack project",
-    timeline: "Oct 2025 - Oct 2025",
-    description: "Role-based e-commerce application with admin and user dashboards, session authentication, password hashing, and product management.",
-    hashtags: [
-      "",
-    ],
-    image: "https://res.cloudinary.com/dpc9p1npw/image/upload/f_auto,q_auto/project4_kiebyu.webp",
-    skills: [
-      { name: "Bootstrap", color: "#7952B3", icon: SiBootstrap },
-      { name: "Node", color: "#00FF00", icon: FaNodeJs },
-      { name: "Express", color: "#FFF", icon: SiExpress },
-      { name: "Handlebars", color: "#FF5733", icon: SiHandlebarsdotjs },
-      { name: "MongoDB", color: "#47A248", icon: SiMongodb },
-    ],
-    github: "https://github.com/sajin-cl/Admin_and_User-based-Ecommerce",
-    live: null,
-  },
-
-];
-
-
-
-/* --------------------------------------------------Certification Details------------------------------------------------------------------- */
-export const CERTIFICATIONS_DATA = [
-  {
-    name: "MERN STACK INTERN",
-    issuer: "Logipromt Techno solutions (Kerala)",
-    description: "Developed RESTful APIs using Nodejs and Express following MVC architecture. Developed responsive single-page applications using React with reusable components and efficient state management",
-    image: "/mern_stack_intern_certificate.webp",
-    credential: "https://www.logipromptproacademy.com/certificate/LPA112100813",
-  },
-  {
-    name: "UI/UX 30-Days Webinar",
-    issuer: "NoviTech R&D Pvt Ltd",
-    description: "Mastered end-to-end design workflows: User Research, Wireframing, and High-Fidelity Prototyping.Learn about Figma fundamentals",
-    image: "/ui-ux-certificate.webp",
-    credential: null,
-  },
-  {
-    name: "React Skill Test",
-    issuer: "ARC 360 Jobs",
-    description: "Completed the React Intermediate Certification as part of the Full Stack Developer Skill Competency Test",
-    image: "/React-Arc-Intermediate-Certificate.webp",
-    credential: null,
-  },
-  {
-    name: "HTML Skill Test",
-    issuer: "ARC 360 Jobs",
-    description: "Completed the HTML Expert Certification as part of the Full Stack Developer Skill Competency Test",
-    image: "/HTML-Arc-Expert-Certificate.webp",
-    credential: null,
-  },
-  {
-    name: "CSS Skill Test",
-    issuer: "ARC 360 Jobs",
-    description: "Completed the CSS Expert Certification as part of the Full Stack Developer Skill Competency Test",
-    image: "/CSS-Arc-Expert-Certificate.webp",
-    credential: null,
-  },
-  {
-    name: "Digital Marketting",
-    issuer: "First Success Technologies",
-    description: "Completed a 2-day Online Digital Marketing Workshop conducted by Santhosh Kumar A, CEO of First Success Technologies.",
-    image: "/Digital-marketting-certificate.webp",
-    credential: null,
+    github: "https://github.com/phohoccode/october-20",
+    live: "https://lgtcute.berryjam19.chatgpt.site",
   },
 ];
 
+/* --------------------------------------------------Counting Details------------------------------------------------------------------- */
+export const PROJECT_COUNT = PROJECTS_DATA.length;
+export const FREELANCE_PROJECT_COUNT = 3;
 
-export const TESTIMONIALS_DATA = [
-  {
-    quote: "The website you made for me is really useful. Now my clients can easily contact me, and I can clearly showcase my wedding decoration works. It has made things much easier for my business.",
-    name: "Ajith Kumar",
-    title: "AK Decoration Services",
-  },
-  {
-    quote: "The portfolio you built for me is really impressive. It helps highlight my skills and projects clearly, and makes it easy for others to explore my work. Thanks a lot, Sajin.",
-    name: "Sanjeev Kumar",
-    title: "UX/UI Designer",
-  },
-  {
-    quote: "The Cherry's Honey eCommerce website looks modern and smooth. The CRM and order management system were done really well, making it easy to manage customers and sales.",
-    name: "Sajin.D",
-    title: "Cherrys Honey",
-  },
-  {
-    quote: "Sajin creates professional and creative poster designs for our digital marketing campaigns. He understands our requirements quickly and consistently delivers engaging designs",
-    name: "Abilash",
-    title: "Digital Marketing Agency",
-  },
+export const GITHUB_USERNAME = "phohoccode";
+export const GITHUB_REPO_COUNT = 64;
 
+export const CODING_PROFILE_DATA = [
+  { key: "githubRepos", title: "GITHUB REPO", count: GITHUB_REPO_COUNT },
+  { key: "totalProjects", title: "TỔNG DỰ ÁN", count: PROJECT_COUNT },
+  { key: "freelanceProjects", title: "DỰ ÁN FREELANCE", count: FREELANCE_PROJECT_COUNT },
 ];
+
+export const TESTIMONIALS_DATA = [];
 
 /* --------------------------------------------------FAQ Details------------------------------------------------------------------- */
 export const FAQ_DATA = [
   {
-    q: "Are you available for immediate joining?",
-    a: "Yes. I am available to join immediately and open to full-time opportunities."
+    q: "Bạn có thể nhận việc ngay không?",
+    a: "Có. Tôi sẵn sàng bắt đầu làm việc ngay và cởi mở với các cơ hội toàn thời gian.",
   },
   {
-    q: "What technologies do you specialize in?",
-    a: "I primarily work with React.js, Next.js, Node.js, Express.js, MongoDB, TypeScript, JavaScript, Tailwind CSS, and REST APIs."
+    q: "Bạn chuyên sâu về những công nghệ nào?",
+    a: "Tôi làm việc chủ yếu với React.js, Next.js, Node.js, Express.js, MongoDB, TypeScript, JavaScript, Tailwind CSS và REST API.",
   },
   {
-    q: "Do you have industry experience?",
-    a: "Yes. I completed a 6-month internship as a MERN Stack Developer and have also delivered freelance projects for clients."
+    q: "Bạn đã có kinh nghiệm thực tế chưa?",
+    a: "Có. Tôi đã hoàn thành kỳ thực tập 6 tháng ở vị trí Lập trình viên MERN Stack và thực hiện nhiều dự án freelance cho khách hàng.",
   },
   {
-    q: "What type of roles are you looking for?",
-    a: "I am seeking Frontend Developer, Backend Developer, React Developer, MERN Stack Developer, or Full Stack Developer roles."
+    q: "Bạn đang tìm kiếm vị trí công việc nào?",
+    a: "Tôi hướng tới các vị trí Frontend Developer, Backend Developer, React Developer, MERN Stack Developer hoặc Full Stack Developer.",
   },
   {
-    q: "Can you work with existing codebases?",
-    a: "Yes. I will take the time to understand the existing codebase, learn the project structure, and contribute by fixing issues and implementing new features."
+    q: "Bạn có thể làm việc với mã nguồn có sẵn (codebase cũ) không?",
+    a: "Có. Tôi sẵn sàng dành thời gian tìm hiểu cấu trúc dự án hiện tại, nắm bắt quy trình để sửa lỗi và phát triển tính năng mới.",
   },
   {
-    q: "Why should we hire you?",
-    a: "I focus on writing clean, maintainable code, building responsive user interfaces, and delivering practical full-stack solutions. I am eager to learn, adapt quickly, and contribute effectively from day one."
+    q: "Tại sao doanh nghiệp nên tuyển dụng bạn?",
+    a: "Tôi chú trọng viết code sạch, dễ bảo trì, xây dựng giao diện responsive và mang lại giải pháp full-stack thực tế. Tôi ham học hỏi, thích nghi nhanh và đóng góp hiệu quả ngay từ ngày đầu.",
   },
   {
-    q: "How can I contact you?",
+    q: "Làm thế nào để liên hệ với bạn?",
     a: (
       <>
-        You can reach me through the{" "}
+        Bạn có thể liên hệ qua{" "}
         <a href="#contact" className="text-lime-400 hover:underline">
-          Contact Form
-        </a>
-        , LinkedIn, or email. I usually respond within 24 hours.
+          Biểu mẫu liên hệ
+        </a>{" "}
+        hoặc email. Tôi thường phản hồi trong vòng 24 giờ.
       </>
     ),
-  }
+  },
 ];

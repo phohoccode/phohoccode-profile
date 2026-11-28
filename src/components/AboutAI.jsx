@@ -9,7 +9,7 @@ export default function AboutAI() {
     const textRef = useRef(null);
 
     useEffect(() => {
-        const originalText = "ASK AI ABOUT SAJIN.CL";
+        const originalText = "HỎI AI VỀ NHAN QUỐC VIỆT";
         const animation = { progress: 0 };
 
         const tween = gsap.to(animation, {
@@ -39,10 +39,10 @@ export default function AboutAI() {
         >
             <p
                 ref={textRef}
-                aria-label="ASK AI ABOUT SAJIN.CL"
+                aria-label="HỎI AI VỀ NHAN QUỐC VIỆT"
                 className="text-2xl sm:text-3xl md:text-5xl lg:text-6xl font-mono font-bold bg-linear-to-t from-gray-400 via-gray-200 to-gray-100 bg-clip-text text-transparent tracking-wide text-center md:text-left leading-tight"
             >
-                ASK AI ABOUT SAJIN.CL
+                HỎI AI VỀ NHAN QUỐC VIỆT
             </p>
 
             <MdKeyboardDoubleArrowRight className="shrink-0 text-gray-300 text-4xl md:text-6xl rotate-90 md:rotate-0" />

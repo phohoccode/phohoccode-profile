@@ -1,10 +1,10 @@
 export const AUTO_RESPONSE = (name) => `
-Hi ${name || "User"},
+Xin chào ${name || "Bạn"},
 
-Thank you for reaching out through my portfolio website.
+Cảm ơn bạn đã liên hệ qua website portfolio của tôi.
 
-I have received your message and will contact you shortly.
+Tôi đã nhận được tin nhắn của bạn và sẽ phản hồi trong thời gian sớm nhất.
 
-Regards,
-SAJIN CL
+Trân trọng,
+NHAN QUỐC VIỆT
 `;
