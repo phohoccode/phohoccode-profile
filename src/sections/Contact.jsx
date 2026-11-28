@@ -150,7 +150,7 @@ const Contact = () => {
           <form
             ref={formRef}
             onSubmit={submitForm}
-            className="flex flex-col gap-3 p-3"
+            className="flex flex-col gap-3 sm:p-3"
           >
             <div>
               <label className="block text-xs font-mono text-lime-200 mb-1">
