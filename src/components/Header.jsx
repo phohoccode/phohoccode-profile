@@ -1,0 +1,134 @@
+import { RiMenu3Fill } from "react-icons/ri";
+import { GiCrossedSwords } from "react-icons/gi";
+import { useState } from "react";
+import { Link, useLocation } from "react-router-dom";
+import { NAV_LINKS } from '@/config/data';
+
+export default function Header() {
+
+  const [isOpen, setIsOpen] = useState(false);
+  const location = useLocation();
+
+  const isHashLink = (href) => href.startsWith("/#") || href.startsWith("#");
+
+  const handleNavClick = (href) => {
+    if (isHashLink(href)) {
+      const targetHref = href.startsWith("/") ? href : `/${href}`;
+      window.location.href = targetHref;
+    }
+  };
+
+  const getLinkClasses = (href) => {
+    if (isHashLink(href)) {
+      return "text-gray-400 hover:text-lime-400 font-mono font-medium transition";
+    }
+
+    return location.pathname === href
+      ? "text-lime-400 font-mono font-medium transition"
+      : "text-gray-400 hover:text-lime-400 font-mono font-medium transition";
+  };
+
+  return (
+    <header className="fixed top-0 w-full bg-stone-950/98 z-50 overflow-x-hidden">
+      <nav className=" mx-auto px-4 md:px-8 h-14 flex items-center justify-between">
+        <a
+          className="text-xl font-bold text-lime-300 tracking-widest flex items-center gap-2 cursor-pointer animate-pulse"
+          href="/#hero"
+          onClick={(e) => {
+            e.preventDefault();
+            handleNavClick("/#hero");
+          }}
+        >
+          <img src="/logo.png" alt="sajin-cl-logo" width={30} height={25}/>
+          <span className="drop-shadow-[0_0_55px_#0aff47]  font-space font-bold">{"SAJIN  CL"}</span>
+        </a>
+
+        {/* Desktop Navbar */}
+        <div className="hidden lg:flex items-center font-mono text-sm gap-8">
+          {NAV_LINKS.map((link, index) => (
+            isHashLink(link.href) ? (
+              <a
+                key={index}
+                href={link.href}
+                onClick={(e) => {
+                  e.preventDefault();
+                  handleNavClick(link.href);
+                }}
+                className={getLinkClasses(link.href)}
+                tabIndex={0}
+              >
+                {link.name}
+              </a>
+            ) : (
+              <Link
+                key={index}
+                to={link.href}
+                className={getLinkClasses(link.href)}
+              >
+                {link.name}
+              </Link>
+            )
+          ))}
+          <a
+            href="/#contact"
+            onClick={(e) => {
+              e.preventDefault();
+              handleNavClick("/#contact");
+            }}
+            className="bg-lime-400  italic px-5 py-1 inline-block transform skew-x-[-20deg] hover:bg-lime-300 transition"
+          >
+            <span className="block skew-x-20 text-xs font-popins -tracking-tight">
+              HIRE ME ↗
+            </span>
+          </a>
+        </div>
+
+        {/* Mobile Menu Button */}
+        <div className="lg:hidden px-2">
+          <button
+            onClick={() => setIsOpen(!isOpen)}
+            className="text-lime-400"
+          >
+            {isOpen ? (
+              <GiCrossedSwords size={26} className="drop-shadow-[0_0_10px_#0aff47]" />
+            ) : (
+              <RiMenu3Fill size={26} className="drop-shadow-[0_0_10px_#0aff47]" />
+            )}
+          </button>
+        </div>
+      </nav>
+
+      {/* Mobile Dropdown */}
+      {isOpen && (
+        <div className="lg:hidden bg-stone-950 border-t font-space border-stone-800">
+          {NAV_LINKS.map((link, index) => (
+            isHashLink(link.href) ? (
+              <a
+                key={index}
+                href={link.href}
+                onClick={(e) => {
+                  e.preventDefault();
+                  handleNavClick(link.href);
+                  setIsOpen(false);
+                }}
+                className="block px-6 py-3 text-gray-400 hover:text-lime-300 transition"
+              >
+                {link.name}
+              </a>
+            ) : (
+              <Link
+                key={index}
+                to={link.href}
+                onClick={() => setIsOpen(false)}
+                className={getLinkClasses(link.href) + " block px-6 py-3 nav-glow transition"}
+              >
+                {link.name}
+              </Link>
+            )
+          ))}
+        </div>
+      )}
+    </header>
+  );
+};
+
