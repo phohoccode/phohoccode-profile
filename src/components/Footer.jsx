@@ -1,5 +1,5 @@
 import { SOCIAL_LINKS } from "@/config/data";
-import { motion } from 'framer-motion';
+import { motion } from "framer-motion";
 
 const Footer = () => {
   return (
@@ -13,15 +13,13 @@ const Footer = () => {
         {/* Logo */}
         <a
           href="#hero"
-          className="text-white text-sm tracking-widest flex  justify-center">
-          <img src="/images/header-logo.png" alt="nhan-quoc-viet-logo" loading="lazy" className="h-12 w-12 rounded-lg object-contain" />
+          className="text-white text-sm tracking-widest flex  justify-center"
+        >
           <div className="footer-logo-info ml-3">
-            <p className="text-xl font-poppins">Nhan Quốc Việt</p>
-            <p className="text-xs text-lime-300">lập trình viên web</p>
+            <p className="text-xl font-poppins">phohoccode</p>
+            <p className="text-xs text-lime-300">Lập trình viên web</p>
           </div>
         </a>
-
-
 
         {/* Social */}
         <div className="text-white text-xl flex gap-3">
@@ -45,10 +43,16 @@ const Footer = () => {
       {/* Copyright */}
       <div className="text-white/70 text-xs font-semibold text-center md:text-start md:ml-5 pt-4 border-t border-white/10 font-mono tracking-wider">
         © {new Date().getFullYear()}
-        <a href="https://github.com/phohoccode"
+        <a
+          href="https://github.com/phohoccode"
           target="_blank"
           rel="noopener noreferrer"
-          className="text-lime-300 cursor-auto"> Nhan Quốc Việt</a>. Đã đăng ký bản quyền.
+          className="text-lime-300 cursor-auto"
+        >
+          {" "}
+          phohoccode
+        </a>
+        . Đã đăng ký bản quyền.
       </div>
       <div className="text-white/50 text-[10px]  text-center md:text-start md:ml-5 pt-1 pb-4 font-mono tracking-wider">
         Xây dựng bằng đam mê. Thiết kế với tâm huyết.

@@ -1,4 +1,5 @@
 import { motion } from "framer-motion";
+import { FaQuoteLeft } from "react-icons/fa";
 import styles from "@/styles/Testimonials.module.css";
 
 function Testimonials({ testimonials }) {
@@ -37,8 +38,8 @@ function Testimonials({ testimonials }) {
               >
                 <div className="flex flex-col justify-between h-full p-4">
 
-                  <div className="text-4xl text-center">
-                    <i className="fas fa-quote-left text-lime-300"></i>
+                  <div className="text-center mb-3">
+                    <FaQuoteLeft className="text-lime-300 mx-auto text-3xl" />
                   </div>
 
                   <p className="mb-4 text-xs leading-relaxed tracking-wide font-mono text-white">

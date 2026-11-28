@@ -1,5 +1,5 @@
 import { useRef, useState } from "react";
-import { FiAlertTriangle } from "react-icons/fi";
+import { FiAlertTriangle, FiArrowUpRight } from "react-icons/fi";
 import Typewriter from "typewriter-effect";
 import { motion } from 'framer-motion';
 import { CONTACT_DETAILS_DATA } from "@/config/data";
@@ -42,7 +42,7 @@ const Contact = () => {
 
       formDataToSend.append("access_key", import.meta.env.VITE_WEB3FORMS_TOKEN);
 
-      formDataToSend.append("subject", "Xác nhận liên hệ Portfolio | NHAN QUỐC VIỆT");
+      formDataToSend.append("subject", "Xác nhận liên hệ Portfolio | phohoccode");
       formDataToSend.append("from_name", "Website Portfolio");
       formDataToSend.append("replyto", formData?.email);
 
@@ -127,9 +127,9 @@ const Contact = () => {
                 <div className="contact-label-box flex flex-col">
                   <span className="contact-label inline-block text-gray-400 text-xs font-mono mb-2">{cont?.label}</span>
                   <span
-                    className="contact-href inline-block text-white text-sm font-mono hover:text-lime-300 hover:cursor-pointer"
+                    className="contact-href inline-flex items-center gap-1.5 text-white text-sm font-mono hover:text-lime-300 hover:cursor-pointer"
                   >
-                    {cont.href} ↗
+                    {cont.href} <FiArrowUpRight className="text-lime-300" />
                   </span>
                 </div>
               </div>
@@ -163,7 +163,7 @@ const Contact = () => {
                 required
                 value={formData.name}
                 onChange={handleChange}
-                placeholder="tên của bạn"
+                placeholder="Tên của bạn"
                 className="w-full border font-mono text-gray-300 text-sm py-4 border-gray-800 px-4 focus:outline-none focus:ring-2 focus:ring-lime-400"
               />
             </div>
@@ -196,7 +196,7 @@ const Contact = () => {
                 onChange={handleChange}
                 className="w-full border text-gray-500 font-mono py-3 text-sm border-gray-800 px-3 bg-stone-950 focus:outline-none focus:ring-2 focus:ring-lime-400"
               >
-                <option value="">chọn một tùy chọn</option>
+                <option value="">Chọn một tùy chọn</option>
                 <option value="Tuyển dụng / Nhân sự">
                   Tuyển dụng / Nhân sự
                 </option>
@@ -216,7 +216,7 @@ const Contact = () => {
                 autoComplete="off"
                 value={formData.message}
                 onChange={handleChange}
-                placeholder="viết tin nhắn của bạn tại đây..."
+                placeholder="Viết tin nhắn của bạn tại đây..."
                 className="w-full border border-gray-800 font-mono text-gray-300 text-sm px-4 py-2 focus:outline-none focus:ring-2 focus:ring-lime-400"
               ></textarea>
             </div>
@@ -232,7 +232,7 @@ const Contact = () => {
               Nếu bạn gặp sự cố khi gửi biểu mẫu liên hệ, vui lòng liên hệ trực tiếp với tôi qua
               <a
                 className="text-lime-300 underline ml-2 "
-                href="https://mail.google.com/mail/?view=cm&fs=1&to=phodev.test@gmail.com&su=Li%C3%AAn%20h%E1%BB%87%20tuy%E1%BB%83n%20d%E1%BB%A5ng&body=Xin%20ch%C3%A0o%20Nhan%20Qu%E1%BB%91c%20Vi%E1%BB%87t%2C%0A%0AT%C3%B4i%20mu%E1%BB%91n%20trao%20%C4%91%E1%BB%95i%20v%E1%BB%81%20m%E1%BB%99t%20c%C6%A1%20h%E1%BB%99i%20h%E1%BB%A3p%20t%C3%A1c%20c%C3%B9ng%20b%E1%BA%A1n.">Email</a>.</p>
+                href="https://mail.google.com/mail/?view=cm&fs=1&to=phodev.test@gmail.com&su=Li%C3%AAn%20h%E1%BB%87%20tuy%E1%BB%83n%20d%E1%BB%A5ng&body=Xin%20ch%C3%A0o%20phohoccode%2C%0A%0AT%C3%B4i%20mu%E1%BB%91n%20trao%20%C4%91%E1%BB%95i%20v%E1%BB%81%20m%E1%BB%99t%20c%C6%A1%20h%E1%BB%99i%20h%E1%BB%A3p%20t%C3%A1c%20c%C3%B9ng%20b%E1%BA%A1n.">Email</a>.</p>
           </form>
 
           {message && (

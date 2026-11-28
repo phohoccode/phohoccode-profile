@@ -32,6 +32,12 @@ import {
   SiVite,
   SiEslint,
   SiSvg,
+  SiTypeorm,
+  SiMinio,
+  SiReactquery,
+  SiExpress,
+  SiMariadb,
+  SiPrettier,
 } from "react-icons/si";
 import { IoLogoCss3 } from "react-icons/io5";
 import { GrMysql } from "react-icons/gr";
@@ -39,7 +45,7 @@ import { VscVscode } from "react-icons/vsc";
 import { FaNodeJs } from "react-icons/fa6";
 import { MdAttachEmail, MdOutlineWifiCalling3 } from "react-icons/md";
 
-let searchQuery = "Nhan Quốc Việt là ai";
+let searchQuery = "phohoccode là ai";
 
 let encodedQuery = encodeURIComponent(searchQuery);
 
@@ -84,7 +90,7 @@ export const SOCIAL_LINKS = [
   { icon: FaGithub, href: "https://github.com/phohoccode", name: "Github" },
   {
     icon: MdAttachEmail,
-    href: "https://mail.google.com/mail/?view=cm&fs=1&to=phodev.test@gmail.com&su=Li%C3%AAn%20h%E1%BB%87%20tuy%E1%BB%83n%20d%E1%BB%A5ng&body=Xin%20ch%C3%A0o%20Nhan%20Qu%E1%BB%91c%20Vi%E1%BB%87t%2C%0A%0AT%C3%B4i%20mu%E1%BB%91n%20trao%20%C4%91%E1%BB%95i%20v%E1%BB%81%20m%E1%BB%99t%20c%C6%A1%20h%E1%BB%99i%20h%E1%BB%A3p%20t%C3%A1c%20c%C3%B9ng%20b%E1%BA%A1n.",
+    href: "https://mail.google.com/mail/?view=cm&fs=1&to=phodev.test@gmail.com&su=Li%C3%AAn%20h%E1%BB%87%20tuy%E1%BB%83n%20d%E1%BB%A5ng&body=Xin%20ch%C3%A0o%20phohoccode%2C%0A%0AT%C3%B4i%20mu%E1%BB%91n%20trao%20%C4%91%E1%BB%95i%20v%E1%BB%81%20m%E1%BB%99t%20c%C6%A1%20h%E1%BB%99i%20h%E1%BB%A3p%20t%C3%A1c%20c%C3%B9ng%20b%E1%BA%A1n.",
     name: "phodev.test@gmail.com",
   },
   {
@@ -289,13 +295,13 @@ export const SKILLS_DATA = {
 };
 
 export const PROFICIENCY_DATA = [
-  { name: "React.js / Next.js", percentage: 86 },
-  { name: "Node.js / NestJS / Fastify", percentage: 86 },
-  { name: "PostgreSQL / MySQL / Prisma", percentage: 84 },
-  { name: "Tailwind CSS", percentage: 85 },
-  { name: "TypeScript", percentage: 82 },
-  { name: "Docker / Nginx / DevOps", percentage: 75 },
-  { name: "Tối ưu hóa SEO", percentage: 78 },
+  { name: "React.js / Next.js", percentage: 85 },
+  { name: "NestJS", percentage: 82 },
+  { name: "TypeScript", percentage: 80 },
+  { name: "Tailwind CSS (Cơ bản)", percentage: 55 },
+  { name: "PostgreSQL / MySQL / Prisma (Cơ bản)", percentage: 50 },
+  { name: "Tối ưu hóa SEO (Cơ bản)", percentage: 45 },
+  { name: "Docker / Nginx / DevOps (Cơ bản)", percentage: 40 },
 ];
 
 export const SERVICE_INTEGRATIONS_DATA = [
@@ -322,7 +328,7 @@ export const PROJECTS_DATA = [
     bannerName: "PHODEV",
     name: "PHODEV — MARKETPLACE MÃ NGUỒN",
     category: "Full Stack · NestJS & Next.js",
-    timeline: "2026 - Đang nâng cấp",
+    timeline: "2026 - Đang vận hành",
     description:
       "Marketplace mua bán source code, template và UI kits xây dựng với NestJS, Next.js, React 19, MySQL (Prisma), Socket.IO, payOS, Cloudflare R2, Swagger, Google OAuth, Zalo/Messenger/Telegram & OpenAI.",
     hashtags: ["https://phodev.xyz"],
@@ -449,6 +455,71 @@ export const PROJECTS_DATA = [
     github: "https://github.com/phohoccode/october-20",
     live: "https://lgtcute.berryjam19.chatgpt.site",
   },
+  {
+    no: "06",
+    bannerName: "SkyRoute",
+    name: "SKYROUTE — LẬP KẾ HOẠCH BAY DRONE",
+    category: "Full Stack · NestJS & Next.js",
+    timeline: "Tháng 07/2026 - 11/2026",
+    description:
+      "Ứng dụng lập kế hoạch bay drone & thiết kế lộ trình waypoint xây dựng với TypeScript, Node.js, Next.js, React, Tailwind CSS, Radix UI / shadcn/ui, TanStack Query, React Hook Form, MapLibre GL, Terra Draw, NestJS, Express, MySQL 8, TypeORM, Redis (BullMQ), MinIO (S3), ClamAV, Sharp, Zod, Vitest, Testing Library, pnpm & Docker Compose.",
+    hashtags: ["https://github.com/phohoccode/skyroute"],
+    image: null,
+    skills: [
+      { name: "Next.js", color: "#FFFFFF", icon: SiNextdotjs },
+      { name: "React", color: "#61DAFB", icon: SiReact },
+      { name: "TypeScript", color: "#3178C6", icon: SiTypescript },
+      { name: "Tailwind CSS", color: "#06B6D4", icon: SiTailwindcss },
+      { name: "Radix UI / shadcn/ui", color: "#FFFFFF", icon: SiShadcnui },
+      { name: "TanStack Query", color: "#FF4154", icon: SiReactquery },
+      { name: "NestJS", color: "#E0234E", icon: SiNestjs },
+      { name: "Express", color: "#FFFFFF", icon: SiExpress },
+      { name: "MySQL 8", color: "#00758F", icon: GrMysql },
+      { name: "TypeORM", color: "#FE0902", icon: SiTypeorm },
+      { name: "Redis (BullMQ)", color: "#DC382D", icon: SiRedis },
+      { name: "MinIO (S3)", color: "#C72E49", icon: SiMinio },
+      { name: "Zod", color: "#3E67B1", icon: SiZod },
+      { name: "Sharp", color: "#99CC00", icon: SiSharp },
+      { name: "Docker Compose", color: "#2496ED", icon: SiDocker },
+      { name: "Vitest", color: "#6E9F18", icon: SiVitest },
+      { name: "pnpm", color: "#F69220", icon: SiPnpm },
+    ],
+    github: "https://github.com/phohoccode/skyroute",
+    live: null,
+  },
+  {
+    no: "07",
+    bannerName: "SmartOrder",
+    name: "SMARTORDER — ĐẶT MÓN & QUẢN LÝ BÁN HÀNG",
+    category: "Full Stack · NestJS & Next.js",
+    timeline: "Tháng 06/2026 - 11/2026",
+    description:
+      "Hệ thống đặt món & quản lý bán hàng xây dựng với TypeScript, Node.js, Next.js, React, Tailwind CSS, shadcn/ui, Base UI, NextAuth.js, TanStack Table, Recharts, NestJS, Express, Prisma ORM, MySQL / MariaDB, Socket.IO, Passport/JWT, PayOS, Cloudflare R2 (S3), Google OAuth, Nodemailer, Web Push, Swagger, Jest & Supertest.",
+    hashtags: ["https://github.com/phohoccode/smart-order"],
+    image: null,
+    skills: [
+      { name: "Next.js", color: "#FFFFFF", icon: SiNextdotjs },
+      { name: "React", color: "#61DAFB", icon: SiReact },
+      { name: "TypeScript", color: "#3178C6", icon: SiTypescript },
+      { name: "Tailwind CSS", color: "#06B6D4", icon: SiTailwindcss },
+      { name: "shadcn/ui & Base UI", color: "#FFFFFF", icon: SiShadcnui },
+      { name: "Lucide React", color: "#F56565", icon: SiLucide },
+      { name: "NestJS", color: "#E0234E", icon: SiNestjs },
+      { name: "Express", color: "#FFFFFF", icon: SiExpress },
+      { name: "Node.js", color: "#339933", icon: FaNodeJs },
+      { name: "Prisma ORM", color: "#FFFFFF", icon: SiPrisma },
+      { name: "MySQL", color: "#00758F", icon: GrMysql },
+      { name: "MariaDB", color: "#003545", icon: SiMariadb },
+      { name: "Socket.IO", color: "#FFFFFF", icon: SiSocketdotio },
+      { name: "Cloudflare R2 (S3)", color: "#F38020", icon: SiCloudflare },
+      { name: "Swagger", color: "#85EA2D", icon: SiSwagger },
+      { name: "Jest & Supertest", color: "#C21325", icon: SiJest },
+      { name: "ESLint", color: "#4B32C3", icon: SiEslint },
+      { name: "Prettier", color: "#F7B93E", icon: SiPrettier },
+    ],
+    github: "https://github.com/phohoccode/smart-order",
+    live: null,
+  },
 ];
 
 /* --------------------------------------------------Counting Details------------------------------------------------------------------- */
@@ -473,16 +544,16 @@ export const FAQ_DATA = [
     a: "Có. Tôi sẵn sàng bắt đầu làm việc ngay và cởi mở với các cơ hội toàn thời gian.",
   },
   {
-    q: "Bạn chuyên sâu về những công nghệ nào?",
-    a: "Tôi làm việc chủ yếu với React.js, Next.js, Node.js, Express.js, MongoDB, TypeScript, JavaScript, Tailwind CSS và REST API.",
+    q: "Bạn nắm vững nhất những công nghệ nào?",
+    a: "Thế mạnh chính của tôi là NestJS, Next.js, React và TypeScript. Các công nghệ khác như Tailwind CSS, PostgreSQL, MySQL, Prisma, Supabase hay Docker tôi chỉ nắm ở mức cơ bản để hỗ trợ triển khai dự án.",
   },
   {
     q: "Bạn đã có kinh nghiệm thực tế chưa?",
-    a: "Có. Tôi đã hoàn thành kỳ thực tập 6 tháng ở vị trí Lập trình viên MERN Stack và thực hiện nhiều dự án freelance cho khách hàng.",
+    a: "Có. Tôi đã trực tiếp xây dựng và vận hành nhiều dự án web thực tế xoay quanh NestJS, Next.js, React và TypeScript.",
   },
   {
     q: "Bạn đang tìm kiếm vị trí công việc nào?",
-    a: "Tôi hướng tới các vị trí Frontend Developer, Backend Developer, React Developer, MERN Stack Developer hoặc Full Stack Developer.",
+    a: "Tôi hướng tới các vị trí Frontend Developer (React / Next.js), Backend Developer (NestJS) hoặc Full Stack Developer (TypeScript).",
   },
   {
     q: "Bạn có thể làm việc với mã nguồn có sẵn (codebase cũ) không?",

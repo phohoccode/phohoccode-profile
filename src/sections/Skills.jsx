@@ -26,7 +26,7 @@ const Skills = () => {
           <span
             className="text-gray-400 text-xs font-mono"
           >
-            TÔI CHUYÊN SÂU CÁC CÔNG NGHỆ SAU ĐÂY
+            CHÍNH: NESTJS, NEXT.JS, REACT, TYPESCRIPT · CÁC CÔNG NGHỆ KHÁC TỪNG LÀM QUA Ở MỨC CƠ BẢN
           </span>
         </motion.p>
 
@@ -66,7 +66,7 @@ const Skills = () => {
           {/* Frontend skills*/}
           <div className="frontend-skills-container px-5 py-2">
             <h2 className="text-lime-300 text-xs mb-5 font-mono">
-              nhanquocviet@dev : ~$
+              phohoccode@dev : ~$
               <span className="text-white"> ls skills/frontend</span>
             </h2>
             <div className="flex flex-wrap gap-2">
@@ -90,7 +90,7 @@ const Skills = () => {
           {/* Backend skills*/}
           <div className="backend-skills-container px-5 py-2">
             <h2 className="text-lime-300 text-xs mb-5 font-mono">
-               nhanquocviet@dev : ~$
+               phohoccode@dev : ~$
               <span className="text-white"> ls skills/backend</span>
             </h2>
             <div className="flex flex-wrap gap-2">

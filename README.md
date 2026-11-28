@@ -1,5 +1,5 @@
 
-# Nhan Quốc Việt — Developer Portfolio
+# phohoccode — Developer Portfolio
 
 A modern, responsive developer portfolio built to showcase my projects, skills, and development journey.
 
@@ -14,7 +14,7 @@ A modern, responsive developer portfolio built to showcase my projects, skills, 
 
 ## About
 
-Hi, I'm **Nhan Quốc Việt**, a developer passionate about creating modern web experiences with clean UI, smooth animations, and responsive design.
+Hi, I'm **phohoccode**, a developer passionate about creating modern web experiences with clean UI, smooth animations, and responsive design.
 
 This portfolio showcases my projects, technical skills, and experience through an interactive and user-friendly interface.
 
@@ -124,5 +124,5 @@ Explore the portfolio:
 ---
 
 <p align="center">
-  <i>Designed and developed by Nhan Quốc Việt.</i>
+  <i>Designed and developed by phohoccode.</i>
 </p>

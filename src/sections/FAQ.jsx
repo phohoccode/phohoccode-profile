@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 import { FAQ_DATA } from "@/config/data";
 import { motion } from "framer-motion";
+import { FiPlus, FiMinus } from "react-icons/fi";
 
 const FAQ = () => {
   const [activeIndex, setActiveIndex] = useState(null);
@@ -43,7 +44,7 @@ const FAQ = () => {
               </h3>
 
               <span className="text-xl font-semibold text-lime-400 font-mono">
-                {activeIndex === index ? "−" : "+"}
+                {activeIndex === index ? <FiMinus /> : <FiPlus />}
               </span>
             </button>
 

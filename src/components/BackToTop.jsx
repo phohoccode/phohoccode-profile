@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react';
+import { FiArrowUp } from 'react-icons/fi';
 
 export default function BackToTop() {
   const [isVisible, setIsVisible] = useState(false);
@@ -25,12 +26,14 @@ export default function BackToTop() {
   return (
     <button
       onClick={scrollToTop}
-      className={`fixed bottom-5 right-10 cursor-pointer bg-lime-400 text-stone-950 px-4 py-2 skew-x-[-8deg] shadow-lg hover:bg-lime-300 transform hover:-translate-y-2 z-50 transition-all duration-300 ${
+      className={`fixed bottom-4 right-4 md:bottom-5 md:right-10 cursor-pointer bg-lime-400 text-stone-950 px-3 py-1.5 md:px-4 md:py-2 skew-x-[-8deg] shadow-lg hover:bg-lime-300 transform hover:-translate-y-2 z-50 transition-all duration-300 ${
         isVisible ? 'opacity-80 scale-100 pointer-events-auto' : 'opacity-0 scale-75 pointer-events-none'
       }`}
       aria-label="Lên đầu trang"
     >
-      <span className="inline-block skew-x-[8deg] font-extrabold">↑</span>
+      <span className="inline-flex items-center justify-center skew-x-[8deg]">
+        <FiArrowUp className="text-lg stroke-[2.5]" />
+      </span>
     </button>
   );
 }

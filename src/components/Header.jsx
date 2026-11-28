@@ -1,11 +1,11 @@
 import { RiMenu3Fill } from "react-icons/ri";
 import { GiCrossedSwords } from "react-icons/gi";
+import { FiArrowUpRight } from "react-icons/fi";
 import { useState } from "react";
 import { Link, useLocation } from "react-router-dom";
-import { NAV_LINKS } from '@/config/data';
+import { NAV_LINKS } from "@/config/data";
 
 export default function Header() {
-
   const [isOpen, setIsOpen] = useState(false);
   const location = useLocation();
 
@@ -39,13 +39,14 @@ export default function Header() {
             handleNavClick("/#hero");
           }}
         >
-          <img src="/images/header-logo.png" alt="nhan-quoc-viet-logo" width={36} height={36} className="w-9 h-9 rounded-lg object-contain" />
-          <span className="drop-shadow-[0_0_55px_#0aff47]  font-space font-bold">{"NHAN QUỐC VIỆT"}</span>
+          <span className="drop-shadow-[0_0_55px_#0aff47]  font-space font-bold">
+            {"phohoccode"}
+          </span>
         </a>
 
         {/* Desktop Navbar */}
         <div className="hidden lg:flex items-center font-mono text-sm gap-8">
-          {NAV_LINKS.map((link, index) => (
+          {NAV_LINKS.map((link, index) =>
             isHashLink(link.href) ? (
               <a
                 key={index}
@@ -67,8 +68,8 @@ export default function Header() {
               >
                 {link.name}
               </Link>
-            )
-          ))}
+            ),
+          )}
           <a
             href="/#contact"
             onClick={(e) => {
@@ -77,22 +78,25 @@ export default function Header() {
             }}
             className="bg-lime-400  italic px-5 py-1 inline-block transform skew-x-[-20deg] hover:bg-lime-300 transition"
           >
-            <span className="block skew-x-20 text-xs font-popins -tracking-tight">
-              HỢP TÁC ↗
+            <span className="inline-flex items-center gap-1 skew-x-20 text-xs font-popins -tracking-tight">
+              HỢP TÁC <FiArrowUpRight className="text-sm" />
             </span>
           </a>
         </div>
 
         {/* Mobile Menu Button */}
         <div className="lg:hidden px-2">
-          <button
-            onClick={() => setIsOpen(!isOpen)}
-            className="text-lime-400"
-          >
+          <button onClick={() => setIsOpen(!isOpen)} className="text-lime-400">
             {isOpen ? (
-              <GiCrossedSwords size={26} className="drop-shadow-[0_0_10px_#0aff47]" />
+              <GiCrossedSwords
+                size={26}
+                className="drop-shadow-[0_0_10px_#0aff47]"
+              />
             ) : (
-              <RiMenu3Fill size={26} className="drop-shadow-[0_0_10px_#0aff47]" />
+              <RiMenu3Fill
+                size={26}
+                className="drop-shadow-[0_0_10px_#0aff47]"
+              />
             )}
           </button>
         </div>
@@ -101,7 +105,7 @@ export default function Header() {
       {/* Mobile Dropdown */}
       {isOpen && (
         <div className="lg:hidden bg-stone-950 border-t font-space border-stone-800">
-          {NAV_LINKS.map((link, index) => (
+          {NAV_LINKS.map((link, index) =>
             isHashLink(link.href) ? (
               <a
                 key={index}
@@ -120,15 +124,17 @@ export default function Header() {
                 key={index}
                 to={link.href}
                 onClick={() => setIsOpen(false)}
-                className={getLinkClasses(link.href) + " block px-6 py-3 nav-glow transition"}
+                className={
+                  getLinkClasses(link.href) +
+                  " block px-6 py-3 nav-glow transition"
+                }
               >
                 {link.name}
               </Link>
-            )
-          ))}
+            ),
+          )}
         </div>
       )}
     </header>
   );
-};
-
+}

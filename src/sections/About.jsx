@@ -1,6 +1,7 @@
 import { motion } from "framer-motion";
 import AboutHighlights from "@/components/AboutHighlights";
 import AboutAI from "@/components/AboutAI";
+import { FiArrowRight } from "react-icons/fi";
 
 const About = () => {
   return (
@@ -37,7 +38,7 @@ const About = () => {
             viewport={{ once: true }}
           >
             VỀ <span className="text-lime-300">TÔI </span>
-            <span className="hidden md:inline-block">→</span>
+            <FiArrowRight className="hidden md:inline-block align-middle ml-1" />
           </motion.h1>
 
           <motion.h2
@@ -58,24 +59,21 @@ const About = () => {
           </motion.h2>
 
           <motion.p
-            className="text-white text-justify text-base leading-normal tracking-widest py-3 [word-spacing:0.25rem] md:[word-spacing:0.5rem] font-space lg:text-left"
+            className="text-white text-left text-base leading-normal tracking-widest py-3 [word-spacing:0.25rem] md:[word-spacing:0.5rem] font-space lg:text-left"
             initial={{ opacity: 0 }}
             whileInView={{ opacity: 1, transition: { duration: 1 } }}
             viewport={{ once: true }}
           >
             XIN CHÀO, TÔI LÀ{" "}
-            <span className="text-lime-300">NHAN QUỐC VIỆT</span>, MỘT{" "}
+            <span className="text-lime-300">phohoccode</span>, MỘT{" "}
             <span className="text-lime-300">LẬP TRÌNH VIÊN WEB</span> ĐANG
-            KHÔNG NGỪNG HỌC HỎI VÀ RÈN LUYỆN QUA CÁC DỰ ÁN THỰC TẾ. TÔI THƯỜNG
-            LÀM VIỆC VỚI{" "}
+            KHÔNG NGỪNG HỌC HỎI VÀ RÈN LUYỆN QUA CÁC DỰ ÁN THỰC TẾ. THẾ MẠNH
+            CHÍNH CỦA TÔI LÀ{" "}
             <span className="text-lime-300">
-              REACT, NEXT.JS, TYPESCRIPT, TAILWIND CSS
-            </span>{" "}
-            Ở PHÍA FRONTEND CÙNG{" "}
-            <span className="text-lime-300">
-              NODE.JS, NESTJS, FASTIFY, POSTGRESQL, MYSQL (PRISMA)
-            </span>{" "}
-            VÀ <span className="text-lime-300">SUPABASE</span> Ở PHÍA BACKEND.
+              NESTJS, NEXT.JS, REACT VÀ TYPESCRIPT
+            </span>
+            ; CÁC CÔNG NGHỆ KHÁC NHƯ TAILWIND CSS, POSTGRESQL, MYSQL (PRISMA),
+            SUPABASE HAY DOCKER TÔI NẮM Ở MỨC CƠ BẢN VÀ ĐANG TÌM HIỂU SÂU THÊM.
             MỤC TIÊU CỦA TÔI LÀ TẠO RA NHỮNG SẢN PHẨM GỌN GÀNG, DỄ SỬ DỤNG VÀ
             HOÀN THIỆN HƠN MỖI NGÀY.
           </motion.p>

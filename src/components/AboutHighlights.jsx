@@ -2,6 +2,7 @@ import { motion } from 'framer-motion'
 import Counter from "@/components/Counter";
 import { Link } from "react-router-dom";
 import { useState } from "react";
+import { FiArrowRight } from "react-icons/fi";
 
 
 
@@ -56,7 +57,7 @@ export default function AboutHighlights() {
                 viewport={{ once: true }}
                 className="text-gray-100 text-2xl md:text-4xl text-end block tracking-widest px-4 md:px-20 mt-20 mb-5"
             >
-                <span className="text-7xl">B</span>ẠN MUỐN
+                <span className="text-5xl md:text-7xl">B</span>ẠN MUỐN
                 <span className="text-lime-300"> LÀM WEBSITE?</span>
             </motion.span>
 
@@ -72,7 +73,7 @@ export default function AboutHighlights() {
                 viewport={{ once: true }}
                 className="text-gray-100  text-2xl md:text-4xl text-start block tracking-widest px-4 md:px-20 mt-20 mb-5"
             >
-                <span className="text-7xl">C</span>ÔNG NGHỆ
+                <span className="text-5xl md:text-7xl">C</span>ÔNG NGHỆ
                 <span className="text-lime-300" > CHÍNH LÀ GÌ?</span>
             </motion.span>
 
@@ -91,27 +92,27 @@ export default function AboutHighlights() {
                 viewport={{ once: true }}
                 className="text-gray-100 text-2xl md:text-4xl text-end block tracking-widest px-4 md:px-20 mt-20 mb-7"
             >
-                <span className="text-7xl">L</span>àm sao để đảm bảo
+                <span className="text-5xl md:text-7xl">L</span>àm sao để đảm bảo
                 <span className="text-lime-300"> TỐC ĐỘ WEBSITE?</span>
             </motion.span>
 
             <ul className="group text-gray-100 text-2xl md:text-4xl block tracking-widest px-4 md:px-20 mb-20 max-w-max ml-auto">
                 <li className="text-xl mb-3 grid grid-cols-[auto_1fr] gap-3 items-center">
-                    <span className="text-gray-400">→</span>
+                    <FiArrowRight className="text-gray-400" />
                     <div>
                         <span className="text-sm">nén</span>
                         <span className="text-lime-300 font-bold"> HÌNH ẢNH</span>
                     </div>
                 </li>
                 <li className="text-xl mb-3 grid grid-cols-[auto_1fr] gap-3 items-center">
-                    <span className="text-gray-400">→</span>
+                    <FiArrowRight className="text-gray-400" />
                     <div>
                         <span className="text-sm">tải</span>
                         <span className="text-lime-300 font-bold"> LAZY LOADING</span>
                     </div>
                 </li>
                 <li className="text-xl mb-3 grid grid-cols-[auto_1fr] gap-3 items-center">
-                    <span className="text-gray-400">→</span>
+                    <FiArrowRight className="text-gray-400" />
                     <div>
                         <span className="text-sm">tối giản</span>
                         <span className="text-lime-300 font-bold"> MÃ NGUỒN</span>
