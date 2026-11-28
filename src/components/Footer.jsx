@@ -54,7 +54,7 @@ const Footer = () => {
         </a>
         . Đã đăng ký bản quyền.
       </div>
-      <div className="text-white/50 text-[10px]  text-center md:text-start md:ml-5 pt-1 pb-4 font-mono tracking-wider">
+      <div className="text-white/50 text-[10px]  text-center md:text-start md:ml-5 pt-1 pb-16 md:pb-4 font-mono tracking-wider">
         Xây dựng bằng đam mê. Thiết kế với tâm huyết.
       </div>
     </motion.footer>
