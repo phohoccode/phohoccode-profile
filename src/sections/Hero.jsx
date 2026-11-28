@@ -16,7 +16,7 @@ const Hero = () => {
 
   return (
     <section id="hero" className="min-h-screen flex items-center justify-center bg-stone-950 py-8 lg:py-0 overflow-hidden">
-      <div className="w-full mx-auto px-6 lg:px-10 flex flex-col lg:flex-row-reverse items-center justify-between gap-16 lg:gap-12">
+      <div className="w-full mx-auto px-4 lg:px-10 flex flex-col lg:flex-row-reverse items-center justify-between gap-16 lg:gap-12">
         {/* RIGHT SIDE: Animated Image & Floating Icons */}
         <div className="relative flex justify-center items-center w-full lg:w-1/2">
 

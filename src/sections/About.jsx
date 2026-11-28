@@ -30,7 +30,7 @@ const About = () => {
         </div>
 
         {/* Right side content */}
-        <div className="w-full lg:w-1/2 text-center md:text-left p-3 relative">
+        <div className="w-full lg:w-1/2 text-center md:text-left px-4 py-3 lg:p-3 relative">
           <motion.h1
             className="h1 text-white py-3 text-center lg:text-left font-mono"
             initial={{ x: -50, opacity: 0 }}
