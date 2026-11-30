@@ -2,17 +2,20 @@ import { useRef, useState } from "react";
 import { FiAlertTriangle, FiArrowUpRight } from "react-icons/fi";
 import Typewriter from "typewriter-effect";
 import { motion } from 'framer-motion';
+import HCaptcha from "@hcaptcha/react-hcaptcha";
 import { CONTACT_DETAILS_DATA } from "@/config/data";
 
-
+const WEB3FORMS_HCAPTCHA_SITEKEY = "50b2fe65-b00b-4b9e-ad62-3ba471098be2";
 
 const Contact = () => {
 
   const formRef = useRef(null);
+  const captchaRef = useRef(null);
 
   const [message, setMessage] = useState("");
   const [loading, setLoading] = useState(false);
   const [status, setStatus] = useState(null);
+  const [captchaToken, setCaptchaToken] = useState("");
   const [formData, setFormData] = useState({
     name: "",
     email: "",
@@ -34,14 +37,30 @@ const Contact = () => {
   /* Form Submit Code -------->*/
   const submitForm = async (e) => {
     e.preventDefault();
+
+    const accessKey = import.meta.env.VITE_WEB3FORMS_TOKEN;
+    if (!accessKey) {
+      setStatus("error");
+      setMessage("Biểu mẫu chưa được cấu hình Web3Forms Access Key.");
+      setTimeout(() => { setMessage("") }, 4000);
+      return;
+    }
+
+    if (!captchaToken) {
+      setStatus("error");
+      setMessage("Vui lòng xác nhận Captcha trước khi gửi tin nhắn.");
+      setTimeout(() => { setMessage("") }, 4000);
+      return;
+    }
+
     setLoading(true);
 
     try {
 
       const formDataToSend = new FormData(formRef.current);
 
-      formDataToSend.append("access_key", import.meta.env.VITE_WEB3FORMS_TOKEN);
-
+      formDataToSend.append("access_key", accessKey);
+      formDataToSend.append("h-captcha-response", captchaToken);
       formDataToSend.append("subject", "Xác nhận liên hệ Portfolio | phohoccode");
       formDataToSend.append("from_name", "Website Portfolio");
       formDataToSend.append("replyto", formData?.email);
@@ -60,6 +79,8 @@ const Contact = () => {
         setStatus("success");
         setMessage("Gửi tin nhắn thành công!");
         setFormData({ name: "", email: "", inquiryType: "", message: "" });
+        setCaptchaToken("");
+        captchaRef.current?.resetCaptcha();
       } else {
         setStatus("error");
         setMessage(data.message || "Đã có lỗi xảy ra");
@@ -72,7 +93,7 @@ const Contact = () => {
     }
     finally {
       setLoading(false);
-      setTimeout(() => { setMessage("") }, 3000);
+      setTimeout(() => { setMessage("") }, 4000);
     }
 
   };
@@ -219,6 +240,17 @@ const Contact = () => {
                 placeholder="Viết tin nhắn của bạn tại đây..."
                 className="w-full border border-gray-800 font-mono text-gray-300 text-sm px-4 py-2 focus:outline-none focus:ring-2 focus:ring-lime-400"
               ></textarea>
+            </div>
+
+            <div className="my-1 flex justify-center md:justify-start overflow-x-auto">
+              <HCaptcha
+                ref={captchaRef}
+                sitekey={WEB3FORMS_HCAPTCHA_SITEKEY}
+                reCaptchaCompat={false}
+                theme="dark"
+                onVerify={(token) => setCaptchaToken(token)}
+                onExpire={() => setCaptchaToken("")}
+              />
             </div>
 
             <button
